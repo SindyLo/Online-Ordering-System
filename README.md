@@ -2,7 +2,7 @@
 
 提供助教與同學操作的響應式線上點餐原型，涵蓋開單、選店與選餐、結單彙整及發餐流程，適合作為 UI/UX 設計與前端介面展示。
 
-🔗 **線上展示（Live Demo）**：[點此開啟班級線上點餐系統](https://你的帳號.github.io/你的專案名稱/)
+🔗 **線上展示（Live Demo）**：[點此開啟班級線上點餐系統](https://sindylo.github.io/Online-Ordering-System/)
 
 ## 主要功能
 
