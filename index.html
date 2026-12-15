@@ -1050,6 +1050,170 @@ details[open] > summary::after, details[open] > .disclosure::after,
   .class-history-content { padding:9px; }
   .class-history-day > summary { padding-left:10px; }
 }
+
+/* Store selection, menus and ordering */
+.selection-panel h2 { margin-bottom: 16px; }
+.selection-panel .store-split { grid-template-columns: minmax(130px, 1fr) minmax(0, 2fr); }
+.selection-panel .store-list { padding-inline-start: 1.55em; }
+.selection-panel .store-list li { margin-bottom: 5px; }
+.sketch-store, .nb-item { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(14px, 2vw, 22px); }
+.sketch-store h3, .menu-store h3 { margin: 0; font-size: clamp(1.1rem, 2vw, 1.45rem); }
+.address-line, .order-meta, .price-controls { display:flex; gap:8px; align-items:center; }
+.address-line { margin-top: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--line); color: var(--ink-2); }
+.map-pin { width:44px; height:44px; display:inline-grid; place-items:center; flex:none; border:1px solid var(--line); border-radius:11px; background:var(--card); }
+.map-pin svg { width:24px; height:24px; }
+.sketch-reviews { padding-block:12px; }
+.rating-link { padding:.42em .8em; border:1px solid transparent; border-radius:999px; background:var(--ok-l); color:var(--ok); font:inherit; font-weight:700; cursor:pointer; }
+.rating-stars { color:#a26b00; white-space:nowrap; letter-spacing:.05em; font-weight:700; }
+.rating-stars span { color:var(--ink-3); }
+.menu-store { min-width:0; }
+.menu-store .card-head { align-items:flex-start; }
+.menu-store .rating-link { margin-top:8px; }
+.menu-tabs { display:flex; gap:8px; border-bottom:1px solid var(--line); margin:12px 0; }
+.menu-tabs button { border:0; border-bottom:3px solid transparent; padding:.65em .9em; background:transparent; color:var(--ink-2); font:inherit; font-weight:700; cursor:pointer; }
+.menu-tabs button[aria-pressed="true"] { color:var(--pri-d); border-color:var(--pri-d); }
+.menu-image { border:0; background:transparent; padding:0; cursor:zoom-in; }
+.menu-image img { display:block; max-width:100%; max-height:240px; border-radius:10px; }
+.menu-rail .photo-rail { display:grid; grid-auto-flow:column; grid-auto-columns:clamp(125px, 33%, 250px); gap:10px; scroll-snap-type:x mandatory; padding-bottom:6px; }
+.menu-rail figure { margin:0; min-width:0; scroll-snap-align:start; }
+.menu-rail .food-img { width:100%; height:auto; aspect-ratio:1.45; object-fit:cover; border:1px solid var(--line); border-radius:12px; background:var(--raised); }
+.menu-rail figcaption { color:var(--ink); margin-top:5px; overflow-wrap:anywhere; }
+.menu-rail .rail-next { top:42%; background:var(--card); color:var(--ink); }
+.store-habits { margin-top:12px; padding:11px; }
+.store-management { display:grid; gap:12px; grid-template-columns:minmax(0, 1fr); }
+.store-management .sketch-store { border:0; padding:0 0 12px; }
+.work-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; border:1px solid var(--pri-b); border-radius:12px; overflow:hidden; }
+.work-links .management-tab { width:100%; min-width:0; border:0; border-radius:0; min-height:42px; padding:5px; }
+.work-links .badge { position:static; display:inline-grid; margin-left:3px; }
+.draw-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:14px; }
+.draw-actions .btn { min-height:48px; }
+.draw-stage { text-align:center; padding:34px 12px; }
+.draw-name { width:min(100%,24rem); min-height:66px; padding:10px; overflow:hidden; overflow-wrap:anywhere; display:grid; place-items:center; margin:6px auto 17px; border:2px solid var(--pri-b); border-radius:14px; background:var(--card); box-shadow:0 5px 14px var(--pri-l); color:var(--pri-d); font-size:1.8rem; font-weight:800; }
+
+.add-item { display:grid; grid-template-columns:auto minmax(0,1fr) minmax(44px,74px) auto; gap:6px; padding:8px; }
+.add-item #newItemName, .add-item #newItemPrice { width:100%; min-width:0; }
+.order-person { display:grid; grid-template-columns:minmax(0,1fr) minmax(64px,105px); gap:12px; align-items:start; }
+.order-meta { justify-content:space-between; flex-wrap:wrap; }
+.order-meta .row { margin-inline-start:auto; }
+.announcement-strip { border:1px solid var(--warn); background:var(--warn-l); border-radius:12px; padding:10px 14px; }
+.announcement-row { display:flex; align-items:center; gap:12px; padding:4px 0; color:var(--ink); overflow-wrap:anywhere; }
+.announcement-row svg { width:22px; flex:0 0 22px; color:var(--warn); }
+.nb-search-card { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:12px; border:1px solid var(--line); border-radius:13px; background:var(--card); margin-bottom:14px; }
+.nb-search-card label { font-weight:750; }
+.nb-search-input { display:flex; flex:1 1 150px; align-items:center; min-width:0; background:var(--raised); border:1px solid var(--line); border-radius:9px; }
+.nb-search-input input { min-width:0; border:0; background:transparent; }
+.nb-search-input .btn { border:0; }
+.nb-ops { justify-content:flex-end; }
+.nb-item .nb-menu span { background:none; padding:0; }
+.nb-item .nb-menu span + span::before { content:"・"; }
+.review-cards { display:grid; gap:12px; }
+.review-card .review-saved-text { margin:14px 0; }
+.review-saved-photo, .review-photo img { display:block; width:min(100%, 330px); aspect-ratio:1; object-fit:cover; border-radius:14px; }
+.review-overview { align-items:center; display:flex; flex-wrap:wrap; gap:10px; }
+.review-entry { padding:14px 0; border-bottom:1px solid var(--line); }
+.star-picker { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0 14px; }
+.star-picker button { background:var(--raised); border:1px solid var(--line); color:var(--ink-3); border-radius:9px; font-size:1.45rem; width:42px; min-height:42px; cursor:pointer; }
+.star-picker button.on { color:#a26b00; background:var(--warn-l); border-color:var(--warn); }
+.price-controls { flex-wrap:nowrap; }
+.price-field { display:flex; align-items:center; gap:4px; border:1px solid var(--line); border-radius:9px; padding-inline-start:8px; background:var(--raised); }
+.price-field input { width:64px; border:0; background:transparent; padding-inline:4px; }
+.checkout-table { border:1px solid var(--line); border-radius:11px; }
+.checkout-table td, .checkout-table th { padding:14px 10px; }
+.checkout-table td div { margin-top:6px; }
+[data-color-mode="dark"] :is(.rating-stars,.star-picker button.on,.nb-meta .star) { color:#ffd27c; }
+[data-color-mode="dark"] :is(.rail-next,.store-list button,.map-pin,.menu-tabs button,.nb-search-card,.nb-item,.sketch-store) { background:var(--card); }
+[data-color-mode="dark"] :is(.store-list button.on,.menu-tabs button[aria-pressed="true"]) { color:var(--pri-d); background:var(--pri-l); }
+[data-color-mode="dark"] :is(.announcement-strip,.store-habits) { background:var(--warn-l); color:var(--ink); }
+[data-color-mode="dark"] :is(input,textarea,select) { color:var(--ink); }
+@media(max-width:580px) { .selection-panel .store-split { grid-template-columns:1fr; } .selection-panel .store-list { max-height:180px; overflow:auto; } }
+
+
+
+/* Announcements, store cards and order management */
+.announcement-head { display:flex; align-items:center; gap:8px; }
+.announcement-head > :first-child { flex:1; min-width:0; overflow-wrap:anywhere; }
+.icon-toggle { display:inline-grid; place-items:center; flex:none; min-width:36px; min-height:36px; padding:5px; }
+.icon-toggle svg { width:20px; height:20px; }
+.icon-toggle[aria-expanded="true"]:not([aria-controls$="search"]) svg { transform:rotate(180deg); }
+#older-announcements { margin-top:6px; padding-top:6px; border-top:1px solid var(--line); }
+.ann-ops { flex-wrap:wrap; justify-content:flex-end; }
+.name-search { margin:8px 0 12px; }
+.store-title-row, .menu-store .store-head { display:flex; align-items:center; gap:8px; }
+.menu-store .store-head .medal { flex:none; }
+.store-title-row h3, .menu-store .store-head h3 { flex:1; min-width:0; overflow-wrap:anywhere; }
+.store-title-row > .btn { flex:none; padding-inline:8px; }
+.sketch-store .sketch-reviews {display:flex;justify-content:flex-start}
+.store-management .sketch-store { padding-bottom:0; }
+.store-contact { overflow-wrap:anywhere; margin:0 0 12px; }
+.menu-summary { margin:10px 0 0; font-size:.9rem; }
+#orderForm { scroll-margin-top:calc(var(--meal-header-height, 64px) + 16px); }
+.review-upload { margin-bottom:12px; }
+.review-upload label { position:relative; }
+.review-file { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer; }
+.review-upload label:focus-within { outline:2px solid var(--pri-d); outline-offset:2px; }
+#meal-reviews .review-card { min-width:0; }
+.checkout-table tfoot td.num { text-align:right; justify-content:flex-end; }
+.checkout-table tfoot th { margin-inline-end:auto; }
+
+/* Today's items follow the same five-column layout at every viewport size. */
+.today-items { container-type:inline-size; padding:clamp(10px, 3vw, 30px); border-radius:20px; }
+.today-items > h3 { margin:4px 0 clamp(16px, 4vw, 34px); }
+.today-table table { table-layout:fixed; color:var(--ink-2); font-size:clamp(.86rem, 3cqi, 1.23rem); }
+.today-table col:nth-child(1) { width:20%; }
+.today-table col:nth-child(2) { width:13%; }
+.today-table col:nth-child(3) { width:33%; }
+.today-table col:nth-child(4) { width:15%; }
+.today-table col:nth-child(5) { width:19%; }
+.today-table th, .today-table td { padding:clamp(4px, 1.8cqi, 16px); overflow-wrap:anywhere; }
+.today-table th { font-size:inherit; background:var(--raised); padding-block:clamp(9px, 3cqi, 24px); }
+.today-table td { padding-block:clamp(12px, 4cqi, 28px); }
+.today-table tr:last-child td { border-bottom:0; }
+.today-table td:first-child { color:var(--ink); }
+.today-table th:last-child, .today-table td:last-child { text-align:right; }
+.today-table .price-controls { gap:clamp(3px, 1.5cqi, 12px); }
+.today-table .price-field { min-width:0; max-width:145px; flex:1; background:var(--card); padding-inline:clamp(3px, 1.6cqi, 12px); gap:3px; color:var(--ink); }
+.today-table .price-field:focus-within { outline:2px solid var(--pri); outline-offset:1px; }
+.today-table .price-field input { width:100%; min-width:0; padding:clamp(6px, 1.5cqi, 12px) 0; font-size:inherit; appearance:textfield; box-shadow:none; }
+.today-table .price-field input::-webkit-inner-spin-button { appearance:none; }
+.today-table .btn { min-height:36px; padding:5px clamp(4px, 1.5cqi, 14px); white-space:normal; max-width:100%; font-size:inherit; }
+.today-table [data-act="changePrice"] { color:#2454aa; border-color:currentColor; background:var(--card); }
+.today-table .supply-cell .btn { color:var(--err); border:1px solid #e7b8b8; background:var(--err-l); }
+.today-table .supply-cell [aria-pressed="true"] { border-color:var(--err); box-shadow:inset 0 0 0 1px var(--err); }
+[data-color-mode="dark"] .today-table [data-act="changePrice"] { color:#a8c7ff; }
+@container (max-width:430px) {
+  .today-table .price-controls { flex-wrap:wrap; }
+  .today-table .price-field { flex:0 0 100%; }
+}
+@media (prefers-reduced-motion:reduce) { #orderForm { scroll-behavior:auto; } }
+
+.sketch-store .sketch-reviews {margin:6px 0 8px;padding:0}
+.sketch-store .store-title-row:has(> .medal) + .sketch-reviews {padding-inline-start:32px}
+.store-list-heading {margin-bottom:16px}
+.ann-editor .announcement-head {flex-direction:row}
+.ann-editor .ann-list li:not(.muted)::before {content:none}
+.ann-editor .ann-list li > svg {width:22px;flex:0 0 22px;color:var(--warn)}
+.ann-editor .announcement-head .icon-toggle {height:42px}
+.ann-editor:has(.announcement-head .icon-toggle) #older-announcements-edit {padding-right:56px}
+.ann-editor:has(.announcement-head .icon-toggle) .ann-add {padding-right:57px}
+@media(max-width:520px){
+ .ann-editor:has(.icon-toggle) .ann-list li {display:grid;grid-template-columns:auto minmax(0,1fr)}
+ .ann-editor:has(.icon-toggle) .ann-ops {grid-column:1/-1;justify-self:end}
+ .ann-editor .announcement-head {align-items:flex-end}
+ .ann-editor .announcement-head .icon-toggle {margin-bottom:7px}
+ .ann-editor:has(.announcement-head .icon-toggle) .ann-add {padding-inline:0}
+}
+.ann-editor .ann-list li {align-items:center;flex-wrap:nowrap;gap:6px}
+.ann-editor li [data-user-content] {min-width:0;overflow-wrap:anywhere}
+.ann-editor .ann-ops,.ann-editor .ann-add {display:grid;grid-template-columns:42px max-content;gap:8px;align-items:center}
+.ann-editor .ann-add {grid-template-columns:minmax(0,1fr) 42px max-content;padding-inline:13px}
+.ann-editor :is(.ann-add,.ann-ops) .btn {height:42px;min-height:42px;padding:0 6px;margin:0}
+.ann-editor :is(.ann-add,.ann-ops) .btn:last-child {min-width:64px}
+.order-actions {display:flex;gap:8px;flex:0 1 auto}
+.order-actions .btn {flex:1 1 auto!important;white-space:nowrap;margin:0}
+.order-actions .btn:only-child {min-width:min(180px,40vw)}
+.submit-bar:has([data-act="cancelEdit"]) {flex-wrap:wrap}
+.order-actions:has([data-act="cancelEdit"]) {flex:1 0 min(100%,235px)}
+.order-actions .btn {padding-inline:10px}
 </style>
 </head>
 <body>
@@ -1465,7 +1629,7 @@ function changeLayout(mode) {
 const safeUrl = u => /^https?:\/\//i.test(String(u || '').trim()) ? String(u).trim() : '';
 /* 餐點照片：助教上傳的實拍照優先，否則用依品名產生的示意圖（food.js） */
 const foodImg = m => m.photo || FOOD.url(m.name);
-const foodThumb = (m, cls = 'food-thumb') => `<img class="${cls}" src="${esc(foodImg(m))}" alt="${esc(m.name)}${m.photo ? ' 實拍照' : ' 示意圖'}" loading="lazy">`;
+const foodThumb = (m, cls = 'food-thumb') => `<img class="${cls}" src="${esc(foodImg(m))}" alt="${esc(m.name)}${m.photo ? ' 實拍照' : ''}" loading="lazy">`;
 const telUrl = p => 'tel:' + String(p || '').replace(/[^\d+]/g, '');
 const classes = () => Object.keys(S.roster);
 const stuName = (cls, seat) => seat === 0 ? (S.taProfile[cls]?.name || '助教') : S.roster[cls]?.[seat - 1] || `${seat}號`;
@@ -1740,26 +1904,25 @@ function storeRank(cls) {
   return S.stores.map(st => {
     const os = S.orders.filter(o => o.status !== 'cancelled' && done.get(o.sessionId)?.storeId === st.id);
     const times = new Set(os.map(o => o.sessionId)).size;
-    return { st, qty: os.reduce((a, o) => a + o.qty, 0), times, neg: negPct(st.id, cls) };
-  }).sort((a, b) => b.qty - a.qty || (a.neg ?? 101) - (b.neg ?? 101) || a.st.name.localeCompare(b.st.name, 'zh-Hant'));
+    return { st, qty: os.reduce((a, o) => a + o.qty, 0), times, rating: storeRating(st.id, cls) };
+  }).sort((a, b) => b.qty - a.qty || (b.rating ?? 0) - (a.rating ?? 0) || a.st.name.localeCompare(b.st.name, 'zh-Hant'));
 }
 const storePlace = (id, cls) => storeRank(cls).findIndex(x => x.st.id === id) + 1;
 const byRank = (list, cls) => { const r = storeRank(cls).map(x => x.st.id); return [...list].sort((a, b) => r.indexOf(a.id) - r.indexOf(b.id)); };
-function rankBoard(cls, title = '店家人氣排名') {
-  const r = storeRank(cls);
-  if (!r.length) return '';
-  return `<div class="card rank-card"><div class="card-head"><h3>${esc(title)}</h3><span class="muted">依歷史訂購份數排序</span></div>
-    <ol class="board">${r.map((x, i) => `<li>${medal(i + 1)}<div class="nm"><b>${esc(x.st.name)}</b><small>${x.qty ? `訂購 ${x.qty} 份・開單 ${x.times} 次` : '尚無訂購紀錄'}</small></div>${negChip(x.neg)}</li>`).join('')}</ol></div>`;
+function ratingValue(review) {
+  return Number.isInteger(review.rating) && review.rating >= 1 && review.rating <= 5
+    ? review.rating : review.like === true ? 5 : review.like === false ? 1 : null;
 }
-/* 第 8 頁：負評百分比 = 該班「不喜歡」÷ 該班有效評論 × 100% */
-function negPct(storeId, cls) {
-  const rs = S.reviews.filter(r => r.storeId === storeId && r.cls === cls);
-  if (!rs.length) return null;
-  return Math.round(rs.filter(r => !r.like).length / rs.length * 100);
+function ratingSummary(reviews) {
+  const scores = reviews.map(ratingValue).filter(Number.isInteger);
+  return { count: scores.length, average: scores.length ? scores.reduce((sum, score) => sum + score, 0) / scores.length : null };
 }
-function negChip(p, n) {
-  if (p === null) return '<span class="chip">尚無評價</span>';
-  return `<span class="chip ${p >= 30 ? 'err' : p > 0 ? 'warn' : 'ok'}">負評 ${p}%${n ? `（${n} 則）` : ''}</span>`;
+function storeRating(id, cls) { return ratingSummary(storeReviews(id, cls)).average; }
+function ratingChip(score) {
+  return score == null ? chip('尚無評價') : chip('★ ' + score.toFixed(1), 'ok');
+}
+function stars(score) {
+  return `<span class="rating-stars" aria-label="${score} 顆星">${'★'.repeat(score)}<span>${'☆'.repeat(5 - score)}</span></span>`;
 }
 function reviewImage(photo, itemName) {
   const demo = SAMPLE_BENTOS.includes(photo);
@@ -1808,14 +1971,14 @@ const lineBtn = (st, label = '開啟店家 LINE') => safeUrl(st.line)
   : `<span class="btn sm ghost disabled" title="店家檔案未填 LINE 連結">未提供 LINE</span>`;
 
 function storeInfo(st, cls, showPhotos = true, ordersView = false) {
-  const p = negPct(st.id, cls), n = S.reviews.filter(r => r.storeId === st.id && r.cls === cls).length;
+  const p = storeRating(st.id, cls), n = S.reviews.filter(r => r.storeId === st.id && r.cls === cls).length;
   const ph = showPhotos ? photosOf(st.id, cls) : [], rank = hotRank(st.id).slice(0, 3), place = storePlace(st.id, cls);
   const more = `<dl class="kv"><dt>營業時間</dt><dd>${esc(st.hours || '未填寫')}</dd><dt>地址</dt><dd>${esc(st.address || '未填寫')}</dd>
       <dt>電話</dt><dd>${st.phone ? `<a href="${telUrl(st.phone)}">${esc(st.phone)}</a>` : '未填寫'}</dd></dl>
     ${rank.length ? `<div class="mini hot-list"><b>歷史熱銷：</b>${rank.map((r, i) => `<span>${medal(i + 1)}${esc(r.name)}（${r.qty} 份）</span>`).join('')}</div>` : ''}
     ${ph.length ? `<div class="photos">${ph.map((u, i) => `<img src="${esc(u)}" alt="同學上傳的便當實拍照" data-act="viewPhotos" data-id="${st.id}" data-cls="${cls}" data-i="${i}">`).join('')}</div>` : ''}`;
   return `<div class="store-info">
-    <div class="store-head">${place ? medal(place) : ''}<h3>${esc(st.name)}</h3>${st.customizable ? chip('提供客製', 'ok') : chip('不提供客製')}${ordersView ? reviewButton(st, null) : negChip(p, n)}</div>
+    <div class="store-head">${place ? medal(place) : ''}<h3>${esc(st.name)}</h3>${st.customizable ? chip('提供客製', 'ok') : chip('不提供客製')}${ordersView ? reviewButton(st, null) : ratingChip(p, n)}</div>
     <div class="links">${(st.menuImages || []).length ? `<button class="btn sm" data-act="viewMenu" data-id="${st.id}">菜單圖片（${st.menuImages.length}）</button>` : ''}
       <a class="btn sm ghost" target="_blank" rel="noopener" href="${esc(gmapsUrl(st))}">Google Maps 評價</a>${lineBtn(st)}
       ${st.phone ? `<a class="btn sm ghost only-mobile" href="${telUrl(st.phone)}">撥打電話</a>` : ''}</div>
@@ -1840,28 +2003,45 @@ function fullDateTime(timestamp) {
   const date = new Date(timestamp);
   return `${fullDate(date)} ${hm(date)}`;
 }
-function announceBar(cls, sess) {
-  const list = [...annList(cls)].sort((a, b) => b.time - a.time);
-  const row = a => `<li><span>${esc(a.text)}</span><time datetime="${new Date(a.time).toISOString()}">${fullDateTime(a.time)}</time></li>`;
-  return `<section class="ann-board" aria-label="公告欄"><div class="ann-head"><span class="pin ann-icon">${ICON_ANN} ${esc(cls)} 班</span>
-    ${sess && sess.status === 'open' ? `<span class="countdown"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2M4 5l3-3m10 0 3 3"/></svg>${remainText(sess)}</span>` : ''}</div>
-    ${list.length ? `<ul class="ann-list">${row(list[0])}</ul>` : '<p class="muted">目前沒有公告。</p>'}
-    ${list.length > 1 ? `<details class="ann-more"><summary class="disclosure">其他公告（${list.length - 1}）</summary><ul class="ann-list">${list.slice(1).map(row).join('')}</ul></details>` : ''}</section>`;
+const SEARCH_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>';
+const DISCLOSURE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+function disclosureButton(id, label, icon = DISCLOSURE_ICON) {
+  return `<button type="button" class="btn sm ghost icon-toggle" data-act="toggleSection" aria-controls="${id}" aria-expanded="${Boolean(UI.expanded?.[id])}" aria-label="${label}" title="${label}">${icon}</button>`;
+}
+const sectionHidden = id => UI.expanded?.[id] ? '' : 'hidden';
+const latestAnnouncement = list => [...list].sort((a, b) => b.time - a.time)[0];
+function searchInput(id, label) {
+  return `<input type="search" id="${id}" class="name-search" data-input="nameSearch" value="${esc(UI.search?.[id] || '')}" placeholder="${label}" aria-label="${label}" ${sectionHidden(id)}>`;
+}
+const nameMatches = (name, query) => name.toLocaleLowerCase().includes((query || '').trim().toLocaleLowerCase());
+function announceBar(cls) {
+  const list = annList(cls), latest = latestAnnouncement(list);
+  if (!latest) return '';
+  const row = a => `<div class="announcement-row">${ICON_ANN}<span data-user-content>${esc(a.text)}</span></div>`;
+  return `<section class="ann-board announcement-strip" aria-label="公告欄">
+    <div class="announcement-head">${row(latest)}${list.length > 1 ? disclosureButton('older-announcements', '展開或收合其他公告') : ''}</div>
+    ${list.length > 1 ? `<div id="older-announcements" ${sectionHidden('older-announcements')}>${list.filter(a => a !== latest).map(row).join('')}</div>` : ''}</section>`;
 }
 /* 助教公告管理：新增、刪除、排序、常用公告 */
 function annEditor(cls) {
   const list = annList(cls), tpl = annTpl(cls);
-  return `<div class="ann-editor">
-    <ul class="ann-list edit">${list.length ? list.map((a, i) => `<li><span>${esc(a.text)}</span><span class="ann-ops">
+  const latest = latestAnnouncement(list);
+  const row = a => {
+    const i = list.indexOf(a);
+    return `<li>${ICON_ANN}<span data-user-content>${esc(a.text)}</span><span class="ann-ops">
       <button class="btn sm ghost" data-act="annUp" data-i="${i}" ${i ? '' : 'disabled'} title="上移" aria-label="上移">↑</button>
-      <button class="btn sm danger" data-act="annDel" data-id="${a.id}">刪除</button></span></li>`).join('')
-      : '<li class="muted">目前沒有公告。</li>'}</ul>
-    <div class="ann-add"><input type="text" id="annNew" maxlength="120" data-input="annDraft" value="${esc(UI.annDraft || '')}" placeholder="輸入新公告內容，或點下方常用公告帶入">
-      <button class="btn" data-act="annAdd">新增公告</button></div>
-    <details class="tpl-box"><summary class="disclosure">常用公告</summary><div class="row end"><button class="btn sm ghost" data-act="annTplSave">把輸入內容存成常用</button></div>
+      <button class="btn sm danger" data-act="annDel" data-id="${a.id}">刪除</button></span></li>`;
+  };
+  return `<div class="ann-editor">
+    <div class="announcement-head ann-list edit"><ul class="ann-list">${latest ? row(latest) : '<li class="muted">目前沒有公告。</li>'}</ul>
+      ${list.length > 1 ? disclosureButton('older-announcements-edit', '展開或收合其他公告') : ''}</div>
+    ${list.length > 1 ? `<ul class="ann-list edit" id="older-announcements-edit" ${sectionHidden('older-announcements-edit')}>${list.filter(a => a !== latest).map(row).join('')}</ul>` : ''}
+    <div class="ann-add"><input type="text" id="annNew" maxlength="120" data-input="annDraft" value="${esc(UI.annDraft || '')}" placeholder="輸入新公告內容">
+      <button class="btn ghost" data-act="annTplSave" title="把輸入內容存成常用" aria-label="把輸入內容存成常用">☆</button><button class="btn" data-act="annAdd">新增</button></div>
+    <details class="tpl-box"><summary class="disclosure">常用公告</summary>
       <div class="tpl-list">${tpl.length ? tpl.map((t, i) => `<span class="tpl"><button type="button" data-act="annTplUse" data-i="${i}" title="帶入輸入框">${esc(t)}</button><button type="button" class="x" data-act="annTplDel" data-i="${i}" title="刪除此常用公告" aria-label="刪除此常用公告">×</button></span>`).join('')
         : '<span class="muted">尚無常用公告</span>'}</div>
-      <p class="hint" style="margin:6px 0 0">點一下常用公告會帶入輸入框，可修改後再按「新增公告」。新增時會以小鈴鐺通知同學。</p></details>
+      </details>
   </div>`;
 }
 
@@ -2005,6 +2185,7 @@ function render() {
       section.open = openedSettings.has(section.dataset.settingsSection);
     });
   }
+  $('#view').querySelectorAll('.name-search').forEach(applyNameSearch);
   localize($('#view'));
   $('.skip').textContent = translate('跳至主要內容');
   labelTables();
@@ -2031,8 +2212,9 @@ function draft(cls) {
 }
 function viewSetup() {
   const cls = S.user.cls, sess = curSession(cls), t = today();
-  let html = `<header class="page-head"><h1>開單設定</h1><span>17:00 結單</span></header>${setupMergeLink()}`;
+  let html = `<header class="page-head"><h1>開單設定</h1><span>17:00 結單</span></header>`;
   if (sess) {
+    if (sess.status === "open") html += setupMergeLink();
     const st = storeById(sess.storeId);
     if (sess.hostCls !== cls) {
       return html + `<div class="card ta"><div class="card-head"><h3>本班今日已併入 ${sess.hostCls} 班開單</h3>${sessChip(sess)}</div>
@@ -2049,7 +2231,8 @@ function viewSetup() {
       <div class="card ta"><h3>公告欄管理</h3>${annEditor(cls)}</div>`;
   }
   const d = draft(cls), st = storeById(d.storeId);
-  const drawn = d.mode === 'draw' ? storeById(d.candidate) : null;
+  const mode = UI.setupClass === cls && d.mode ? d.mode : 'manual';
+  const drawn = mode === 'draw' ? storeById(d.candidate) : null;
   const list = byRank(S.stores, cls);
   const current = drawn || st || list[0];
   const opts = [
@@ -2057,18 +2240,19 @@ function viewSetup() {
     ['manualStores', '手動選店', '☷', ''],
     ['nearby', '地圖找店', '⌖', ''],
   ];
-  html += `<div class="mode-btns">${opts.map(([act, label, icon, id]) =>
-    `<button class="mode ${(act === 'drawStore' && drawn) || (act === 'manualStores' && !drawn) ? 'on' : ''}"
+  html += setupMergeLink() + `<div class="mode-btns">${opts.map(([act, label, icon, id]) =>
+    `<button class="mode ${(act === 'drawStore' && drawn) || (act === 'manualStores' && mode === 'manual') ? 'on' : ''}"
       data-act="${act}" data-ret="setup" data-id="${id}"><i aria-hidden="true">${icon}</i><b>${label}</b></button>`).join('')}</div>`;
+  if (UI.drawTicket) return html + `<section class="card draw-stage" aria-live="polite"><div class="draw-name" aria-hidden="true"><span>${esc(UI.drawTicket.name)}</span></div><h2>正在抽籤…</h2></section>`;
   html += `<section class="card selection-panel"><h2>${drawn ? '抽籤結果' : '店家清單'}</h2>
     <div class="${drawn ? 'draw-result' : 'store-split'}">
       ${drawn ? '' : `<ol class="store-list">${list.map(s =>
         `<li><button class="${current?.id === s.id ? 'on' : ''}" aria-pressed="${current?.id === s.id}" data-act="pickStore" data-id="${s.id}">${esc(s.name)}</button></li>`).join('')}</ol>`}
-      ${current ? setupStoreDetail(current, cls) : '<p>請先新增店家。</p>'}
+      ${current ? setupStoreDetail(current, cls, storePlace(current.id, cls)) : '<p>請先新增店家。</p>'}
     </div>
-    ${drawn ? `<div class="row"><button class="btn" data-act="pickStore" data-id="${drawn.id}">確認此店家</button><button class="btn ghost" data-act="drawStore">再抽一次</button></div>`
+    ${drawn ? (!st || st.id !== drawn.id ? `<div class="draw-actions"><button class="btn ghost" data-act="drawStore">再抽一次</button><button class="btn" data-act="pickStore" data-id="${drawn.id}">確認此店家</button></div>` : `<div class="row end"><button class="btn ghost" data-act="drawStore">再抽一次</button></div>`)
     : !st && current ? `<button class="btn sm ghost" data-act="pickStore" data-id="${current.id}">選擇這家</button>` : ''}</section>`;
-  if (!st || drawn) return html + setupPublish(false);
+  if (!st || (drawn && drawn.id !== st.id)) return html;
 
   // 步驟 3 今日品項
   const rank = hotRank(st.id);
@@ -2077,7 +2261,7 @@ function viewSetup() {
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
   });
   html += `<div class="card ta"><div class="card-head"><h3><span class="step-no">3</span>今日可訂品項</h3>
-    <div class="row"><button class="btn sm ghost" data-act="itemsAll">全選</button><button class="btn sm ghost" data-act="itemsTop">只選熱銷前 3</button><button class="btn sm ghost" data-act="itemsNone">清除</button></div></div>
+    <div class="row end"><button class="btn sm ghost" data-act="itemsAll">全選</button><button class="btn sm ghost" data-act="itemsTop">只選熱銷前 3</button><button class="btn sm ghost" data-act="itemsNone">清除</button></div></div>
     ${st.menu.length ? `<div class="item-list">${sorted.map(m => `<label class="item-opt ${d.items.includes(m.id) ? 'on' : ''}">
       <input type="checkbox" data-change="draftItem" value="${m.id}" ${d.items.includes(m.id) ? 'checked' : ''}>${foodThumb(m)}
       <span class="nm">${esc(m.name)}${rankBadge(rank, m.name)}</span><span class="pr">${money(m.price)}</span></label>`).join('')}</div>
@@ -2086,10 +2270,9 @@ function viewSetup() {
     <div class="add-item"><b>增加品項</b>
       <input type="text" id="newItemName" maxlength="30" placeholder="品名，例：滷排骨飯" aria-label="新品項名稱">
       <input type="number" id="newItemPrice" min="1" step="1" placeholder="價格" aria-label="新品項價格">
-      <button class="btn sm" data-act="draftAddItem">新增並勾選</button></div>
-    <p class="hint" style="margin:6px 0 0">新增的品項會同步寫入「${esc(st.name)}」的菜單，並自動勾選為今日可訂。</p></div>`;
+      <button class="btn sm" data-act="draftAddItem">新增</button></div></div>`;
 
-  return html + `<details class="card"><summary>公告欄設定</summary>${annEditor(cls)}</details>`
+  return html + `<details class="card setup-announcements" ${drawn || $('.setup-announcements')?.open ? 'open' : ''}><summary>公告欄設定</summary>${annEditor(cls)}</details>`
     + setupPublish(d.items.length > 0);
 }
 function setupPublish(enabled) {
@@ -2114,40 +2297,64 @@ function photoRail(st, cls, id = 'gallery') {
   const photos = storeGallery(st, cls);
   return `<div class="photo-rail-wrap"><div class="photo-rail" tabindex="0" aria-label="店家照片，可水平捲動">
     ${photos.map((photo, i) => `<button type="button" class="photo-tile" data-act="galleryPhoto" data-id="${esc(st.id)}" data-i="${i}" data-restore="${id}" data-scope="${cls == null ? 'all' : 'class'}">
-      <img loading="lazy" src="${esc(photo.url)}" alt="${photo.demo ? '餐點示意圖' : '同學上傳的照片'} ${i + 1}">${photo.demo ? '<span>示意圖</span>' : ''}</button>`).join('')}</div>
+      <img loading="lazy" src="${esc(photo.url)}" alt="餐點照片 ${i + 1}"></button>`).join('')}</div>
     <button class="rail-next" data-act="railNext" type="button" aria-label="向右捲動照片">›</button></div>`;
 }
 function storeReviews(id, cls) {
   return S.reviews.filter(review => review.storeId === id && (cls == null || review.cls === cls)).sort((a,b) => b.time - a.time);
 }
 function reviewButton(st, cls) {
-  const reviews = storeReviews(st.id, cls);
-  const negative = reviews.length ? Math.round(reviews.filter(review => !review.like).length / reviews.length * 100) : 0;
-  return `<button class="btn sm ghost review-trigger" data-act="storeReviews" data-id="${esc(st.id)}" data-scope="${cls == null ? 'all' : 'class'}">${reviews.length ? `負評 ${negative}%（${reviews.length} 則）` : '尚無評價'} <span aria-hidden="true">›</span></button>`;
+  const {average, count} = ratingSummary(storeReviews(st.id, cls));
+  return `<button class="rating-link" data-act="storeReviews" data-id="${esc(st.id)}" data-scope="${cls == null ? 'all' : 'class'}">${count ? `<span class="rating-stars">★</span> ${average.toFixed(1)}（${count} 則同學評價）` : '尚無評價'} <span aria-hidden="true">›</span></button>`;
 }
-function setupStoreDetail(st, cls) {
-  return `<div class="sketch-store"><h3>${esc(st.name)}</h3>
-    <p>${esc(st.address || '地址未填寫')}</p><a target="_blank" rel="noopener" href="${esc(gmapsUrl(st))}">Google Maps ↗</a>
-    <div class="sketch-reviews"><strong>同學評價</strong> ${reviewButton(st, cls)}</div>
-    ${photoRail(st, cls)}
-    ${st.notes ? `<div class="note-box store-habits"><b>店家習性</b>${esc(st.notes)}</div>` : ''}</div>`;
+const MAP_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M12 1a8 8 0 0 1 8 8c0 4-4.3 8-6.2 11.8-.6 1.3-.9 2.2-1.8 2.2s-1.2-.9-1.8-2.2C8.3 17 4 13 4 9a8 8 0 0 1 8-8Z"/><path fill="#4285f4" d="M6 3.7a8 8 0 0 1 12.8 1.2L12 12Z"/><path fill="#ea4335" d="M6 3.7 12 9l-6.5 5A8 8 0 0 1 6 3.7Z"/><path fill="#fbbc04" d="m5.5 14 6.5-5 2.5 3-6.1 6Z"/><circle fill="white" cx="12" cy="9" r="3"/></svg>';
+function mapLink(st) {
+  return `<a class="map-pin" target="_blank" rel="noopener" href="${esc(gmapsUrl(st))}" title="Google Maps" aria-label="Google Maps">${MAP_ICON}</a>`;
+}
+function menuRail(st, menu = st.menu) {
+  if (!menu.length) return '<p class="muted">尚無菜單品項。</p>';
+  return `<div class="photo-rail-wrap menu-rail"><div class="photo-rail" tabindex="0" aria-label="品項，可水平捲動">
+    ${menu.map(item => `<figure>${foodThumb(item, 'food-img')}<figcaption>${esc(item.name)}・${money(item.price)}</figcaption></figure>`).join('')}</div>
+    <button class="rail-next" data-act="railNext" type="button" aria-label="向右捲動品項">›</button></div>`;
+}
+function storeMenuSummary(st) {
+  const options = st.customizable && st.customOptions?.length ? st.customOptions.join('、') : '未提供';
+  return `<p class="muted menu-summary">菜單 ${st.menu.length} 項・客製：${esc(options)}</p>`;
+}
+function setupStoreDetail(st, cls, place = 0, manage = false) {
+  return `<div class="sketch-store"><div class="store-head store-title-row">
+    ${place ? medal(place) : ''}<h3>${esc(st.name)}</h3>${mapLink(st)}
+    ${manage ? `<button class="btn sm" data-act="editStore" data-id="${esc(st.id)}">編輯</button>` : ''}</div>
+    <div class="sketch-reviews">${reviewButton(st, cls)}</div>
+    <dl class="kv store-contact"><dt>營業時間</dt><dd>${esc(st.hours || '未填寫')}</dd>
+      <dt>地址</dt><dd>${esc(st.address || '未填寫')}</dd>
+      <dt>電話</dt><dd>${st.phone ? `<a href="${telUrl(st.phone)}">${esc(st.phone)}</a>` : '未填寫'}</dd>
+      <dt>LINE</dt><dd>${lineBtn(st)}</dd></dl>
+
+    ${menuRail(st)}
+    ${storeMenuSummary(st)}
+    ${st.notes ? `<div class="note-box store-habits"><b>⚠ 訂購須知</b> ${esc(st.notes)}</div>` : ''}</div>`;
+}
+function menuStoreCard(st, cls, menu = st.menu, place = storePlace(st.id, cls)) {
+  return `<div class="menu-store"><div class="card-head"><div><div class="store-head">${place ? medal(place) : ''}<h3>${esc(st.name)}</h3></div>
+    ${reviewButton(st, cls)}</div>${mapLink(st)}</div>
+    <div class="menu-tabs" role="group" aria-label="菜單顯示">
+      <button type="button" data-act="storePane" data-pane="items" aria-pressed="true">品項</button>
+    <button type="button" data-act="storePane" data-pane="images" aria-pressed="false">菜單</button></div>
+    <div data-store-pane="items">${menuRail(st, menu)}</div>
+    ${st.menuImages?.length ? `<div data-store-pane="images" hidden><button class="menu-image" data-act="viewMenu" data-id="${esc(st.id)}"><img loading="lazy" src="${esc(st.menuImages[0])}" alt="查看菜單圖片"></button></div>` : '<div data-store-pane= "images" hidden class="hint">尚未上傳菜單照片</div>'}${storeMenuSummary(st)}</div>`;
 }
 function openStoreReviews(id, trigger, scope = 'class') {
   const st = storeById(id);
   if (!st) return;
   const cls = scope === 'all' ? null : S.user.cls;
   const reviews = storeReviews(id, cls);
-  const likes = reviews.filter(review => review.like).length;
-  const ratio = reviews.length ? Math.round(likes / reviews.length * 100) : 0;
-  openPanel('同學評價', st.name, `<div class="review-overview"><strong>${reviews.length ? (100 - ratio) + '%' : '—'}</strong>
-      <div><b>${scope === 'all' ? '店家負評' : '本班負評'}</b><p class="muted">${reviews.length} 則評論</p></div>
-      <div class="review-meter" aria-label="喜歡 ${likes} 則，不喜歡 ${reviews.length - likes} 則"><span style="width:${ratio}%"></span></div></div>
-    <h3>評論與照片</h3>${photoRail(st, cls, 'reviews')}
+  const {average, count} = ratingSummary(reviews);
+  openPanel('同學評價', st.name, `<div class="review-overview">${count ? `<strong>${average.toFixed(1)}</strong>${stars(Math.round(average))}<span>${count} 則評論</span>` : '尚無評價'}</div>
     <div class="review-list">${reviews.length ? reviews.map(review => {
-      const name = stuName(review.cls, review.seat);
-      return `<article class="review-entry"><div class="row between"><b>${esc(name)}</b><time>${fmtTime(review.time)}</time></div>
-        ${chip(review.like ? '喜歡' : '不喜歡', review.like ? 'ok' : 'err')}
-        ${review.text ? `<p>${esc(review.text)}</p>` : ''}
+      const name = stuName(review.cls, review.seat), rating = ratingValue(review);
+      return `<article class="review-entry"><div class="row between"><div><b>${esc(name)}</b><div class="muted">${fullDateTime(review.time)}</div></div>${rating ? stars(rating) : ''}</div>
+        ${review.text ? `<p data-user-content>${esc(review.text)}</p>` : ''}
         ${review.photo ? `<button class="review-photo" data-act="galleryPhoto" data-id="${esc(id)}" data-restore="reviews" data-scope="${scope}" data-i="${reviews.filter(x => x.photo).indexOf(review)}"><img src="${esc(savedReviewImage(review).url)}" alt="查看評論餐點照片"></button>` : ''}</article>`;
     }).join('') : '<p class="muted">目前還沒有評論。</p>'}</div>`, trigger);
 }
@@ -2184,9 +2391,12 @@ function viewManage() {
   const st = storeById(sess.storeId);
   const host = sess.hostCls === cls;
   const os = sessOrders(sess.id, true).filter(o => host || o.cls === cls);
+  const valid = os.filter(o => o.status === 'ok').length;
   let html = `<h2 tabindex="-1" id="manage-title">開單中管理</h2>
-    <div class="card ta"><div class="card-head"><h3>${esc(st.name)}</h3><div class="row">${sessChip(sess)}${sess.classes.length > 1 ? chip('跨班併單：' + sess.classes.map(c => c + '班').join('＋'), 'sys') : ''}</div></div>
-    <p class="muted">${md(sess.date)} 開單・主訂班 ${sess.hostCls} 班・有效訂單 ${sessOrders(sess.id).length} 筆</p></div><!--order-details-->`;
+    <div class="card ta manage-order-details"><div class="card-head">
+    <h3>${esc(st.name)} 訂單明細（${valid} 筆有效）</h3>
+    <div class="row">${sessChip(sess)}${sess.classes.length > 1 ? chip('跨班併單：' + sess.classes.map(c => c + '班').join('＋'), 'sys') : ''}</div></div>
+    <p class="muted">${md(sess.date)} 開單・主訂班 ${sess.hostCls} 班</p>${ordersTable(os)}</div>`;
   if (!host) {
     html += `<div class="banner info"><b>本班已併入 ${sess.hostCls} 班開單</b>品項、價格與公告由主訂班管理；以下為本班訂單。</div>`;
   } else if (sess.status !== 'open') {
@@ -2195,13 +2405,12 @@ function viewManage() {
     const counts = {};
     sessOrders(sess.id).forEach(o => { counts[o.itemId] = (counts[o.itemId] || 0) + o.qty; });
     const notIn = st.menu.filter(m => !sess.menu.some(x => x.id === m.id));
-    html += `<div class="card ta"><h3>今日品項：售完與價格異動</h3>
-      <p class="hint">標記售完會通知已點該品項的同學重選；調價會通知受影響同學核對新價格。只有受影響者需要做更改。</p>
-      <div class="table-wrap"><table><thead><tr><th>品項</th><th class="num">目前價格</th><th>調整價格</th><th class="num">已訂份數</th><th>供應狀態</th></tr></thead><tbody>
-      ${sess.menu.map(m => `<tr class="${m.soldOut ? 'warnrow' : ''}"><td><b>${esc(m.name)}</b></td><td class="num">${money(m.price)}</td>
-        <td><div class="row"><input type="number" min="1" step="1" style="width:90px" id="price_${m.id}" value="${m.price}"><button class="btn sm ghost" data-act="changePrice" data-id="${m.id}">調價</button></div></td>
-        <td class="num">${counts[m.id] || 0}</td>
-        <td>${m.soldOut ? `${chip('售完', 'err')} <button class="btn sm ghost" data-act="restock" data-id="${m.id}">恢復供應</button>` : `<button class="btn sm danger" data-act="soldOut" data-id="${m.id}">標記售完</button>`}</td></tr>`).join('')}
+    html += `<div class="card ta today-items"><h3>今日品項：售完與價格異動</h3>
+      <div class="today-table"><table aria-label="今日品項：售完與價格異動"><colgroup><col><col><col><col><col></colgroup><thead><tr><th>品項</th><th class="num">目前價格</th><th>調整價格</th><th class="num">已訂份數</th><th>供應狀態</th></tr></thead><tbody>
+      ${sess.menu.map(m => `<tr><td><b>${esc(m.name)}</b></td><td class="num">${money(m.price)}</td>
+        <td><div class="price-controls"><label class="price-field">$ <input type="number" min="1" step="1" aria-label="${esc(m.name)}調整價格" id="price_${m.id}" value="${m.price}"></label><button class="btn sm ghost" data-act="changePrice" data-id="${m.id}">調價</button></div></td>
+        <td class="num">${counts[m.id] || 0} 份</td>
+        <td class="supply-cell"><button class="btn sm danger" data-act="${m.soldOut ? 'restock' : 'soldOut'}" title="${m.soldOut ? '恢復供應' : '標記售完'}" aria-pressed="${Boolean(m.soldOut)}" aria-label="${esc(m.name)}售完" data-id="${m.id}">售完</button></td></tr>`).join('')}
       </tbody></table></div>
       ${notIn.length ? `<div class="row" style="margin-top:12px"><span class="muted">加開品項：</span><select id="addItemSel" style="width:auto">${notIn.map(m => `<option value="${m.id}">${esc(m.name)}（${money(m.price)}）</option>`).join('')}</select><button class="btn sm ghost" data-act="addItem">加入並推播</button></div>` : ''}
     </div>
@@ -2211,12 +2420,24 @@ function viewManage() {
           const no = notOrdered(sess);
           return `<p>尚未訂餐：<b>${no.length}</b> 人 ${sess.reminded ? chip('已自動提醒', 'sys') : chip(`${REMIND_H}:00 自動提醒`, '')}</p>
           <div class="tags" style="margin-bottom:10px">${no.slice(0, 30).map(x => chip(`${x.cls}${x.seat} ${stuName(x.cls, x.seat)}`)).join('')}${no.length > 30 ? '…' : ''}</div>
-          <button class="btn sm ghost" data-act="remind" ${no.length ? '' : 'disabled'}>提醒他</button>`;
+          <div class="row end"><button class="btn sm ghost" data-act="remind" ${no.length ? '' : 'disabled'}>提醒他</button></div>`;
         })()}</div>
     </div>`;
   }
-  const details = `<div class="card manage-order-details"><h3>訂單明細（${os.filter(o => o.status !== 'cancelled').length} 筆有效）</h3>${ordersTable(os)}</div>`;
-  return html.replace('<!--order-details-->', details);
+  if (host && sess.status !== 'open') {
+    const s = computeStats(sess);
+    const done = sess.status === 'done';
+    html += `<div class="card ta"><div class="card-head"><h3>依班級、座號發放</h3>${done ? chip('發放完成', 'ok') : ''}</div>
+      ${s.byClass.map(b => `<div class="card-head delivery-head"><h4>${b.cls} 班（${b.qty} 份・${money(b.amount)}）</h4>
+        ${!done && b.orders.length ? `<button class="btn sm ghost" data-act="selectDelivery" data-cls="${esc(b.cls)}">${b.orders.every(o => o.delivered) ? '取消全選' : '全選'}</button>` : ''}</div>
+        <div class="table-wrap"><table><thead><tr><th style="width:60px">發放</th><th>座號</th><th>姓名</th><th>品項</th><th class="num">數量</th><th class="num">應收</th></tr></thead><tbody>
+        ${[...b.orders].sort((x, y) => x.seat - y.seat).map(o => `<tr><td><input type="checkbox" data-change="deliver" value="${o.id}" ${o.delivered ? 'checked' : ''} ${done ? 'disabled' : ''} style="width:auto"></td>
+          <td>${seatTxt(o.seat)}</td><td>${esc(stuName(o.cls, o.seat))}</td><td>${esc(o.itemName)}</td><td class="num">${o.qty}</td><td class="num">${money(o.qty * o.unitPrice)}</td></tr>`).join('')}
+        </tbody></table></div>`).join('')}
+      <div class="row end" style="margin-top:12px">${done ? '<button class="btn ok" data-act="archive">封存今日，準備下次開單</button>'
+        : '<button class="btn" data-act="deliverAll">全部發放完成，通知同學評論</button>'}</div></div>`;
+  }
+  return html;
 }
 function ordersTable(os) {
   if (!os.length) return '<p class="muted">目前還沒有訂單。</p>';
@@ -2345,23 +2566,20 @@ function viewStats() {
   const cls = S.user.cls, sess = curSession(cls);
   if (!sess) return empty('今日尚未開單', '開單並結單後，這裡會自動統計份數、客製與金額。');
   const st = storeById(sess.storeId), host = sess.hostCls === cls;
-  const steps = ['open', 'locked', 'ordered', 'accepted', 'done'];
-  const si = steps.indexOf(sess.status);
-  let html = `<h2>結單統計與下單</h2><div class="flow-steps">${['訂餐進行中', '17:00 自動結單', '匯出並下單', '店家確認接單', '依班級座號發放'].map((t, i) =>
-    `<span class="${i === si ? 'on' : i < si ? 'done' : ''}">${t}</span>`).join('')}</div>`;
+  let html = `<h2>結單統計與下單</h2>`;
   if (!host) {
     const s = computeStats(sess, cls);
     return html + `<div class="banner info"><b>本班已併入 ${sess.hostCls} 班</b>由主訂班匯出並向店家下單，以下為本班統計與發放明細。</div>
-      <div class="card">${statsTable(s.items, s.qty, s.amount)}</div><div class="card"><h3>本班發放明細</h3>${ordersTable(sessOrders(sess.id).filter(o => o.cls === cls))}</div>`;
+      <div class="card">${statsTable(s.items, s.qty, s.amount, s.valid)}</div><div class="card"><h3>本班發放明細</h3>${ordersTable(sessOrders(sess.id).filter(o => o.cls === cls))}</div>`;
   }
   const s = computeStats(sess);
   if (sess.status === 'open') {
-    return html + `<div class="banner info"><b>訂餐進行中（${remainText(sess)}）</b>17:00 系統自動結單並鎖定表單。以下為即時預覽。可用上方示範控制「17:00 結單」快轉測試。</div>
-      <div class="card">${statsTable(s.items, s.qty, s.amount)}</div>`;
+    return html + `<div class="banner info"><b>訂餐進行中（${remainText(sess)}）</b></div>
+      <div class="card">${statsTable(s.items, s.qty, s.amount, s.valid)}</div>`;
   }
-  html += `<div class="card sys"><div class="card-head"><h3>${esc(st.name)}・統計結果</h3>${sessChip(sess)}</div>
+  html += `<div class="card sys"><div class="card-head"><h3>${esc(st.name)}・統計結果</h3>${chip("已結單・鎖定", "warn")}</div>
     ${sess.classes.length > 1 ? `<div class="banner info"><b>已合併 ${sess.classes.map(c => c + '班').join('＋')} 訂單</b>${s.byClass.map(b => `${b.cls}班 ${b.qty} 份 ${money(b.amount)}`).join('；')}</div>` : ''}
-    ${statsTable(s.items, s.qty, s.amount)}
+    ${statsTable(s.items, s.qty, s.amount, s.valid)}
     </div>`;
 
   if (s.exceptions.length) {
@@ -2374,9 +2592,9 @@ function viewStats() {
 
   if (sess.status === 'locked') {
     const p = S.taProfile[cls], e = sess.exp || (sess.exp = defaultExp(sess));
-    html += `<div class="card ta"><h3>核對並編輯下單資訊</h3>
+    html += `<div class="card ta"><h3>確認資訊</h3>
       <div class="form-grid">
-        <label class="f"><span>助教姓名</span><input type="text" data-input="prof" data-f="name" value="${esc(p.name)}"></label>
+        <label class="f"><span>姓名</span><input type="text" data-input="prof" data-f="name" value="${esc(p.name)}"></label>
         <label class="f"><span>聯絡電話</span><input type="tel" data-input="prof" data-f="phone" value="${esc(p.phone)}"></label>
         <label class="f"><span>送達日期</span><input type="date" data-input="exp" data-f="date" value="${esc(e.date)}"></label>
         <label class="f"><span>送達時間</span><input type="time" data-input="exp" data-f="time" value="${esc(e.time)}"></label>
@@ -2389,38 +2607,27 @@ function viewStats() {
         <div class="row"><button class="btn" data-act="copyExport">一鍵複製</button>
           ${lineBtn(st, '跳轉店家 LINE 貼上訂單')}
           ${st.phone ? `<a class="btn sm ghost" href="${telUrl(st.phone)}">打電話下單 ${esc(st.phone)}</a>` : ''}
-          <button class="btn sm ghost" data-act="csv">下載 Excel（CSV）</button><button class="btn sm ghost" data-act="print">列印／存成 PDF</button></div>
-        <hr><div class="row"><span>已向店家送出訂單？</span><button class="btn ok" data-act="placed" data-m="LINE">已用 LINE 下單</button><button class="btn ok" data-act="placed" data-m="電話">已用電話下單</button></div>` : ''}
+
+          </div>` : ''}
     </div>`;
   }
-  if (sess.status === 'ordered') {
-    html += `<div class="card ta"><h3>等待店家確認接單</h3>
-      <div class="banner warn"><b>待確認</b>已於 ${fmtTime(sess.placedAt)} 透過${esc(sess.placedBy)}下單，尚未確認店家接單。</div>
-      ${(sess.follow || []).length ? `<p class="muted">追蹤紀錄：${sess.follow.map(fmtTime).join('、')}</p>` : ''}
-      <div class="row"><button class="btn ok" data-act="accepted">店家已確認接單</button>
-      <button class="btn ghost" data-act="followUp">尚未回覆，記錄追蹤</button>
-      ${lineBtn(st, '聯繫店家 LINE')}${st.phone ? `<a class="btn sm ghost" href="${telUrl(st.phone)}">致電店家</a>` : ''}
-      <button class="btn sm ghost" data-act="copyExport">再次複製訂單</button></div></div>`;
-  }
-  if (sess.status === 'accepted' || sess.status === 'done') {
-    const done = sess.status === 'done';
-    html += `<div class="card ta"><div class="card-head"><h3>依班級、座號發放</h3>${done ? chip('發放完成', 'ok') : ''}</div>
-      ${s.byClass.map(b => `<div class="card-head delivery-head"><h4>${b.cls} 班（${b.qty} 份・${money(b.amount)}）</h4>
-        ${!done && b.orders.length ? `<button class="btn sm ghost" data-act="selectDelivery" data-cls="${esc(b.cls)}">${b.orders.every(o => o.delivered) ? '取消全選' : '全選'}</button>` : ''}</div>
-        <div class="table-wrap"><table><thead><tr><th style="width:60px">發放</th><th>座號</th><th>姓名</th><th>品項</th><th class="num">數量</th><th class="num">應收</th></tr></thead><tbody>
-        ${[...b.orders].sort((x, y) => x.seat - y.seat).map(o => `<tr><td><input type="checkbox" data-change="deliver" value="${o.id}" ${o.delivered ? 'checked' : ''} ${done ? 'disabled' : ''} style="width:auto"></td>
-          <td>${seatTxt(o.seat)}</td><td>${esc(stuName(o.cls, o.seat))}</td><td>${esc(o.itemName)}</td><td class="num">${o.qty}</td><td class="num">${money(o.qty * o.unitPrice)}</td></tr>`).join('')}
-        </tbody></table></div>`).join('')}
-      <div class="row end" style="margin-top:12px">${done ? '<button class="btn ok" data-act="archive">封存今日，準備下次開單</button>'
-        : '<button class="btn" data-act="deliverAll">全部發放完成，通知同學評論</button>'}</div></div>`;
-  }
+
   return html;
 }
-function statsTable(items, qty, amount) {
+function statsTable(items, qty, amount, orders) {
   if (!items.length) return '<p class="muted">尚無有效訂單。</p>';
-  return `<div class="table-wrap"><table><thead><tr><th>品項</th><th class="num">份數</th><th>客製／備註明細</th><th class="num">小計</th></tr></thead><tbody>
-    ${items.map(g => `<tr><td><b>${esc(g.name)}</b></td><td class="num">${g.qty}</td><td>${g.desc.size ? [...g.desc].map(([d, q]) => `${q} 份 ${esc(d)}`).join('<br>') : '<span class="muted">—</span>'}</td><td class="num">${money(g.amount)}</td></tr>`).join('')}
-  </tbody><tfoot><tr><td>總計</td><td class="num">${qty} 份</td><td></td><td class="num">${money(amount)}</td></tr></tfoot></table></div>`;
+  const rows = new Map();
+  for (const order of orders) {
+    const notes = orderDesc(order);
+    const key = JSON.stringify([order.itemName, notes]);
+    const row = rows.get(key) || {name:order.itemName, notes, qty:0, amount:0};
+    row.qty += order.qty;
+    row.amount += order.qty * order.unitPrice;
+    rows.set(key, row);
+  }
+  return `<div class="table-wrap checkout-table"><table><thead><tr><th>品項</th><th>客製／備註</th><th class="num">份數</th><th class="num">小計</th></tr></thead><tbody>
+    ${[...rows.values()].map(row => `<tr><td colspan="2"><b>${esc(row.name)}</b><div class="muted">${esc(row.notes || '—')}</div></td><td class="num">${row.qty}</td><td class="num">${money(row.amount)}</td></tr>`).join('')}
+    </tbody><tfoot><tr><th colspan="2">總計</th><td class="num">${qty} 份</td><td class="num">${money(amount)}</td></tr></tfoot></table></div>`;
 }
 function defaultExp(sess) {
   const d = new Date(sess.date + 'T00:00:00'); d.setDate(d.getDate() + 1);
@@ -2483,7 +2690,7 @@ function sortedStores(cls) {
   const sort = UI.storeSort || 'rating';
   const rows = storeRank(cls);
   const dist = item => storeDistance(item.st) ?? Infinity;
-  const value = sort === 'distance' ? dist : sort === 'orders' ? item => -item.times : item => item.neg ?? 101;
+  const value = sort === 'distance' ? dist : sort === 'orders' ? item => -item.times : item => -(item.rating ?? 0);
   return rows.sort((a, b) => (value(a) - value(b)) || a.st.name.localeCompare(b.st.name, 'zh-Hant')).map(row => row.st);
 }
 function storeDistance(st) {
@@ -2491,24 +2698,29 @@ function storeDistance(st) {
   return point ? distM(UI.location || DEFAULT_CENTER, point) : null;
 }
 function storeRanking(cls) {
-  const sort = UI.storeSort || 'rating';
+  const sort = UI.storeSort || 'rating', stores = sortedStores(cls);
   const counts = new Map(storeRank(cls).map(row => [row.st.id, row.times]));
-  return `<section class="card rank-card"><div class="card-head"><h3>店家排名</h3><div class="row" aria-label="店家排序">
+  const row = (st, i) => `<li>${medal(i + 1)}<b class="nm">${esc(st.name)}</b>
+    ${sort === 'distance' ? (storeDistance(st) == null ? '尚無座標' : distTxt(storeDistance(st))) : sort === 'orders' ? counts.get(st.id) + ' 次' : ratingChip(storeRating(st.id, cls))}</li>`;
+  return `<section class="card rank-card"><div class="card-head">
+    <div class="row"><h3>店家排名</h3>${stores.length > 3 ? disclosureButton('remaining-store-ranks', '展開或收合其餘店家排名') : ''}</div>
+    <div class="row" aria-label="店家排序">
     ${Object.entries(STORE_SORTS).map(([key, label]) => `<button class="btn sm ${key === sort ? '' : 'ghost'}" data-act="storeSort" data-sort="${key}" aria-pressed="${key === sort}">${label}</button>`).join('')}</div></div>
     ${sort === 'distance' ? `<p class="hint">${UI.location ? '依目前位置估算直線距離。' : '依學校預設位置估算直線距離。'}</p>` : ''}
-    <ol class="board">${sortedStores(cls).map((st, i) => `<li>${medal(i + 1)}<b class="nm">${esc(st.name)}</b>
-      ${sort === 'distance' ? (storeDistance(st) == null ? '尚無座標' : distTxt(storeDistance(st))) : sort === 'orders' ? counts.get(st.id) + ' 次' : negChip(negPct(st.id, cls))}</li>`).join('')}</ol></section>`;
+    <ol class="board">${stores.slice(0, 3).map(row).join('')}</ol>
+    ${stores.length > 3 ? `<ol class="board" id="remaining-store-ranks" start="4" ${sectionHidden('remaining-store-ranks')}>${stores.slice(3).map((st, i) => row(st, i + 3)).join('')}</ol>` : ''}</section>`;
 }
 function viewStores() {
   if (UI.editStore) return storeEditor();
   if (UI.nb) return viewNearby();
-  const cls = S.user.cls;
-  return `<div class="row between"><h2>店家管理</h2><div class="row"><button class="btn ghost" data-act="nearby">Google 地圖找附近店家</button><button class="btn" data-act="newStore">新增店家</button></div></div>
-    <p class="muted">店家檔案含地址、電話、Google Maps、LINE 訂餐連結、客製設定與合作習性備註。</p>
-    ${storeRanking(cls)}<div class="grid g3 store-management">${sortedStores(cls).map(s => `<div class="card">${storeInfo(s, cls, false)}
-      <div class="sketch-reviews"><strong>同學評價</strong> ${reviewButton(s, cls)}</div>${photoRail(s, cls)}
-      <p class="hint">菜單 ${s.menu.length} 項${s.customizable ? `・客製：${esc(s.customOptions.join('、'))}` : ''}</p>
-      <div class="row end"><button class="btn sm ghost" data-act="editStore" data-id="${s.id}">編輯檔案／菜單</button></div></div>`).join('')}</div>`;
+  const cls = S.user.cls, stores = sortedStores(cls), query = UI.search?.['restaurant-search'];
+  return `<div data-name-search-scope><div class="row between"><h2>店家管理</h2><div class="row">
+      ${disclosureButton('restaurant-search', '搜尋現有餐廳', SEARCH_ICON)}
+      <button class="btn ghost map-pin" data-act="nearby" aria-label="地圖找店">${MAP_ICON}</button><button class="btn" data-act="newStore">新增店家</button></div></div>
+    ${searchInput('restaurant-search', '搜尋現有餐廳')}
+    <div data-unfiltered>${storeRanking(cls)}</div>
+    <div class="store-management">${stores.map((st, i) => `<div class="card" data-name-result="${esc(st.name)}" ${nameMatches(st.name, query) ? '' : 'hidden'}>${setupStoreDetail(st, cls, i + 1, true)}</div>`).join('')}</div>
+    <p class="card muted" data-no-name-results ${stores.some(st => nameMatches(st.name, query)) ? 'hidden' : ''}>找不到符合的店家。</p></div>`;
 }
 function storeEditor() {
   const e = UI.editStore, a = UI.aiDraft;
@@ -2553,7 +2765,7 @@ function storeEditor() {
 
     <div class="card ta"><div class="card-head"><h3>菜單（${e.menu.length} 項）</h3><button class="btn sm ghost" data-act="menuAdd">新增品項</button></div>
       ${e.menu.length ? `<div class="table-wrap"><table class="menu-edit"><thead><tr><th style="width:210px">餐點照片</th><th>品名</th><th style="width:160px">價格</th><th style="width:80px"></th></tr></thead><tbody>
-      ${e.menu.map((m, i) => `<tr><td><div class="photo-cell">${foodThumb(m)}<div class="photo-ops">${m.photo ? chip('實拍照', 'ok') : chip('示意圖')}
+      ${e.menu.map((m, i) => `<tr><td><div class="photo-cell">${foodThumb(m)}<div class="photo-ops">${m.photo ? chip('實拍照', 'ok') : ''}
           <label class="btn sm ghost">${m.photo ? '更換' : '上傳'}實拍照<input type="file" accept="image/*" data-change="itemPhoto" data-i="${i}" hidden></label>
           ${m.photo ? `<button class="btn sm ghost" data-act="itemPhotoDel" data-i="${i}">改回示意圖</button>` : ''}</div></div></td>
         <td><input type="text" data-input="esm" data-i="${i}" data-f="name" value="${esc(m.name)}"></td>
@@ -2647,8 +2859,7 @@ function nbMapSrc(nb) {
 }
 function viewNearby() {
   const nb = UI.nb, c = nb.center;
-  const head = `<div class="row between"><h2>地圖找店</h2><button class="btn ghost" data-act="nbBack">${nb.ret === 'setup' ? '返回開單設定' : '返回店家管理'}</button></div>
-    <p class="muted">定位後列出附近可訂餐的店家，點「匯入」會帶入店家資料與菜單草稿，核對後儲存就能用來開單。</p>`;
+  const head = `<div class="row between"><h2>地圖找店</h2><button class="btn ghost" data-act="nbBack">返回</button></div>`;
   if (!c) return head + `<div class="card"><div class="empty"><h3>定位中…</h3><p>瀏覽器詢問位置權限時請按「允許」；若拒絕會改用預設位置（學校）。</p></div></div>`;
   const key = mapsKey();
   const loc = `<div class="nb-loc"><span class="pin-dot"></span><div><b>${esc(c.label)}</b><small>${c.lat.toFixed(5)}, ${c.lng.toFixed(5)}${c.acc ? `・誤差約 ${c.acc} 公尺` : ''}</small></div></div>`;
@@ -2664,21 +2875,18 @@ function viewNearby() {
       ${p.menu.length ? `<div class="nb-menu">${p.menu.slice(0, 4).map(m => `<span>${esc(m.name)} ${money(m.price)}</span>`).join('')}${p.menu.length > 4 ? `<span class="muted">…共 ${p.menu.length} 項</span>` : ''}</div>`
         : '<div class="hint">Google 地圖不提供菜單，匯入後可上傳菜單圖片用 AI 辨識。</div>'}
       ${p.menu.length ? `<div class="nearby-preview">${p.menu.slice(0,3).map(m => foodThumb(m,'food-img')).join('')}</div>` : ''}
-      <div class="row nb-ops"><button class="btn sm ghost" data-act="nbFocus" data-id="${esc(p.id)}">在地圖上看</button>
-        <a class="btn sm ghost" target="_blank" rel="noopener" href="${esc(mapsSearchUrl(p))}">開啟 Google 地圖</a>
+      <div class="row nb-ops"><a class="btn sm ghost" target="_blank" rel="noopener" href="${esc(mapsSearchUrl(p))}">在地圖查看</a>
         ${exist ? `${chip('已在店家清單', 'ok')}${nb.ret === 'setup' ? `<button class="btn sm" data-act="nbPick" data-id="${exist.id}">選這家開單</button>` : ''}`
           : `<button class="btn sm" data-act="nbImport" data-id="${esc(p.id)}">匯入店家${p.menu.length ? '與菜單' : ''}</button>`}</div></div>`;
   }).join('');
   return head + `
     ${nb.msg ? `<div class="banner warn"><b>使用預設位置</b>${esc(nb.msg)}</div>` : ''}
-    ${nb.source === 'demo' ? `<div class="banner info"><b>示範資料</b>未設定 Google Maps API 金鑰，清單為模擬的附近店家與菜單（實際位置以地圖為準）；地圖本身是真實的 Google 地圖，可直接查看附近餐廳。</div>` : ''}
     <div class="card ta"><div class="row between nb-bar">${loc}
       <div class="row"><select data-change="nbRadius" aria-label="搜尋範圍" style="width:auto">${[500, 1000, 2000].map(r => `<option value="${r}" ${nb.radius === r ? 'selected' : ''}>${distTxt(r)}內</option>`).join('')}</select>
         <button class="btn sm ghost" data-act="nbLocate">重新定位</button>
         <a class="btn sm ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/${encodeURIComponent('餐廳')}/@${c.lat},${c.lng},16z">在 Google 地圖開啟</a></div></div>
     <div class="nb-grid"><div class="nb-map"><iframe title="Google 地圖" src="${esc(nbMapSrc(nb))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-      <div class="nb-list"><label class="f nb-search"><span>搜尋店家</span><input id="nbQuery" type="search" placeholder="輸入店名或地址" value="${esc(UI.mapQuery || '')}"></label>
-      <button class="btn sm ghost" data-act="mapSearch">搜尋店家</button><div class="nb-result-head"><h3>附近餐廳</h3>
+      <div class="nb-list"><div class="nb-search-card"><label for="nbQuery">搜尋店家</label><div class="nb-search-input"><input id="nbQuery" type="text" placeholder="輸入店名或地址" value="${esc(UI.mapQuery || '')}"><button class="btn sm ghost" data-act="mapClear" aria-label="清除搜尋">×</button></div><button class="btn" data-act="mapSearch" aria-label="搜尋店家">⌕</button></div><div class="nb-result-head"><h3>附近餐廳</h3>
        <div class="row"><button class="btn sm ${UI.mapSort === 'rating' ? 'ghost' : ''}" data-act="mapSort" data-sort="distance" aria-pressed="${UI.mapSort !== 'rating'}">距離</button>
        <button class="btn sm ${UI.mapSort === 'rating' ? '' : 'ghost'}" data-act="mapSort" data-sort="rating" aria-pressed="${UI.mapSort === 'rating'}">評分</button></div></div>${nb.loading ? '<p class="muted">搜尋附近店家中…</p>' : items || `<p class="muted">${distTxt(nb.radius)}內沒有找到店家，試著擴大範圍。</p>`}</div></div></div>
     <details class="card nb-key"><summary><b>進階：使用真實 Google 地點資料</b>${key ? chip('已設定金鑰', 'ok') : ''}</summary>
@@ -2787,7 +2995,7 @@ function viewWishes() {
   const cls = S.user.cls;
   const list = S.wishes.filter(w => w.cls === cls).sort((a, b) => (a.status === 'pending' ? 0 : 1) - (b.status === 'pending' ? 0 : 1) || b.history.at(-1).t - a.history.at(-1).t);
   if (!list.length) return `<h2>新店許願審核</h2>` + empty('目前沒有新店許願', '同學提交後會出現在這裡，並以小鈴鐺通知。');
-  return `<h2>新店許願審核</h2><p class="muted">資料不足 → 請補件；通過 → 依店家管理流程建檔（菜單草稿先人工核對）；拒絕 → 填寫原因。雙方通知同步更新。</p>
+  return `<h2>新店許願審核</h2>
     <div class="grid g2">${list.map(w => `<div class="card ${w.status === 'pending' ? 'sys' : ''}"><div class="card-head" id="notice-${esc(w.id)}" tabindex="-1"><h3>${esc(w.name)}</h3>${wishChip(w)}</div>
       <p class="muted">提出者：${esc(who(w.cls, w.seat))}</p>${wishDetail(w)}
       ${w.status === 'pending' ? `<label class="f"><span>補件說明／未通過原因</span><input type="text" data-input="reason" data-id="${w.id}" value="${esc(UI.reason[w.id] || '')}" placeholder="例：請補上菜單照片與價格"></label>
@@ -2866,16 +3074,17 @@ function viewOrder() {
   const cls = S.user.cls, sess = orderSession();
   const isTa = S.user.role === 'ta';
   if (!sess) return (isTa ? '' : announceBar(cls)) + (isTa
-    ? empty('今日尚未開單', '先到首頁選店並發布開單。', '<button class="btn" data-act="tab" data-id="setup">前往開單設定</button>') + viewReview()
-    : empty('今日尚未開單', '助教選定店家並發布開單後，小鈴鐺會通知你。'));
+    ? empty('今日尚未開單', '先到首頁選店並發布開單。', '<button class="btn" data-act="tab" data-id="setup">前往開單設定</button>')
+    : empty('今日尚未開單', '助教選定店家並發布開單後，小鈴鐺會通知你。')) + (isTa ? viewOrderReviews() : '');
   const st = storeById(sess.storeId);
   const writable = canWrite(sess);
-  const mine = sessOrders(sess.id, true).filter(o => canEditOrder(o)).sort((a, b) => b.createdAt - a.createdAt);
+  const mine = sessOrders(sess.id).filter(o => canEditOrder(o)).sort((a, b) => b.createdAt - a.createdAt);
   let html = announceBar(cls, sess) + orderTabs();
   if (!writable) html += '<div class="banner err order-locked" role="status">已結單：表單鎖定，僅可查看</div>';
-  html += `<div class="order-workspace"><div class="grid g2 order-sidebar"><div class="card stu">${storeInfo(st, cls, false, true)}${sess.classes.length > 1 ? `<p class="hint">今日與 ${sess.classes.filter(c => c !== cls).map(c => c + '班').join('、')}跨班團購，由 ${sess.hostCls} 班統一下單。</p>` : ''}</div>
-    <div class="card ${isTa ? 'ta' : 'stu'}"><h3>我的訂單（含代訂）</h3>${mine.length ? mine.map(o => myOrderCard(o, sess, writable)).join('') : '<p class="muted">你今天還沒有訂單。</p>'}</div>${isTa ? viewReview() : ''}</div>`;
-  if (writable) html += orderForm(sess, st);
+  html += `<div class="order-workspace"><div class="grid g2 order-sidebar"><div class="card stu">${menuStoreCard(st, cls, sess.menu)}${sess.classes.length > 1 ? `<p class="hint">今日與 ${sess.classes.filter(c => c !== cls).map(c => c + '班').join('、')}跨班團購，由 ${sess.hostCls} 班統一下單。</p>` : ''}</div>
+    ${mine.length ? `<div class="card ${isTa ? 'ta' : 'stu'}"><h3>我的訂單（含代訂）</h3>${mine.map(o => myOrderCard(o, sess, writable)).join('')}</div>` : ''} ${isTa ? viewOrderReviews() : ''}</div>`;
+  const hidden = sess.orderFormHidden?.[myKey()] ?? mine.some(o => o.orderedBy === myKey());
+  if (writable && (!hidden || (UI.of?.sessionId === sess.id && UI.of.editId))) html += orderForm(sess, st);
   return html + '</div>';
 }
 function myOrderCard(o, sess, writable) {
@@ -2886,12 +3095,12 @@ function myOrderCard(o, sess, writable) {
   if (o.status === 'confirm') extra = `<div class="banner warn" style="margin:8px 0 0"><b>價格異動：${money(o.unitPrice)} → ${money(item?.price)}</b>請確認新價、換餐或取消。</div>`;
   return `<div id="notice-${esc(o.id)}" tabindex="-1" class="order-card ${o.status === 'reselect' || o.status === 'confirm' ? 'need' : ''}">
     <div class="oh"><b>${esc(o.itemName)} x${o.qty}</b>${orderChip(o)}</div>
-    <div class="muted">${self ? '本人' : `代訂：${esc(who(o.cls, o.seat))}`}${o.orderedBy !== myKey() ? `（由 ${esc(keyLabel(o.orderedBy))} 代訂）` : ''}・${money(o.qty * o.unitPrice)}${orderDesc(o) ? '・' + esc(orderDesc(o)) : ''}</div>
-    ${extra}
-    ${writable && o.status !== 'cancelled' ? `<div class="row" style="margin-top:8px">
+    <div class="order-meta"><div class="muted">${self ? '本人' : `代訂：${esc(who(o.cls, o.seat))}`}${o.orderedBy !== myKey() ? `（由 ${esc(keyLabel(o.orderedBy))} 代訂）` : ''}・${money(o.qty * o.unitPrice)}${orderDesc(o) ? '・' + esc(orderDesc(o)) : ''}</div>
+    ${writable && o.status !== 'cancelled' ? `<div class="row end">
       ${o.status === 'confirm' ? `<button class="btn sm ok" data-act="confirmPrice" data-id="${o.id}">確認新價 ${money(item?.price)}</button>` : ''}
       <button class="btn sm ghost" data-act="editOrder" data-id="${o.id}">${o.status === 'reselect' ? '重選餐點' : o.status === 'confirm' ? '換餐' : '修改'}</button>
       <button class="btn sm danger" data-act="cancelOrder" data-id="${o.id}">取消訂單</button></div>` : ''}
+    </div>${extra}
   </div>`;
 }
 function orderForm(sess, st) {
@@ -2899,10 +3108,9 @@ function orderForm(sess, st) {
   if (!UI.of || UI.of.sessionId !== sess.id) { initForm(sess, mySeat()); UI.of.sessionId = sess.id; }
   const f = UI.of, rank = hotRank(st.id);
   const editing = f.editId ? S.orders.find(o => o.id === f.editId) : null;
-  const dup = UI.dupId ? S.orders.find(o => o.id === UI.dupId) : null;
   const item = sess.menu.find(m => m.id === f.itemId);
-  return `<div class="card stu" id="orderForm"><div class="card-head"><h3>${editing ? '修改訂單' : '新增訂單'}</h3>${editing ? '<button class="btn sm ghost" data-act="cancelEdit">放棄修改</button>' : ''}</div>
-    <div class="form-grid">
+  return `<div class="card stu" id="orderForm" tabindex="-1"><div class="card-head"><h3>${editing ? '修改訂單' : '新增訂單'}</h3></div>
+    <div class="order-person">
       <label class="f"><span>用餐者（請假同學可代訂）</span><select data-change="ofSeat" ${editing ? 'disabled' : ''}>
         ${S.user.role === 'ta' ? `<option value="0" ${f.seat === 0 ? 'selected' : ''}>${esc(who(cls, 0))}（本人）</option>` : ''}
         ${(S.roster[cls] || []).map((n, i) => `<option value="${i + 1}" ${f.seat === i + 1 ? 'selected' : ''}>${i + 1}號 ${n}${i + 1 === mySeat() ? '（本人）' : '（代訂）'}</option>`).join('')}</select></label>
@@ -2914,18 +3122,14 @@ function orderForm(sess, st) {
         <input type="radio" name="ofItem" value="${m.id}" data-change="ofItem" ${f.itemId === m.id ? 'checked' : ''} ${m.soldOut ? 'disabled' : ''}>${foodThumb(m)}
         <span class="nm">${esc(m.name)}${m.soldOut ? ' ' + chip('售完', 'err') : rankBadge(rank, m.name)}</span><span class="pr">${money(m.price)}</span></label>`).join('')}</div></div>
     ${st.customizable && st.customOptions.length ? `<div class="f" style="margin:12px 0"><span style="display:block;margin-bottom:6px;font-weight:600;color:var(--ink-2);font-size:.88rem">客製選項</span>
-      <p class="hint custom-hint">飯量與換菜選項擇一。</p><div class="tags">${st.customOptions.map(c => `<label class="tag-opt ${f.custom.includes(c) ? 'on' : ''}"><input type="checkbox" data-change="ofCustom" value="${esc(c)}" ${f.custom.includes(c) ? 'checked' : ''}>${esc(c)}</label>`).join('')}</div></div>`
+      <div class="tags">${st.customOptions.map(c => `<label class="tag-opt ${f.custom.includes(c) ? 'on' : ''}"><input type="checkbox" data-change="ofCustom" value="${esc(c)}" ${f.custom.includes(c) ? 'checked' : ''}>${esc(c)}</label>`).join('')}</div></div>`
       : '<p class="hint">此店家不提供客製服務，如有需求請寫在備註。</p>'}
-    ${item ? `<div class="food-preview">${foodThumb(item, 'food-big')}<div><b>${esc(item.name)}</b><div class="pr">${money(item.price)}</div>
-      <small class="muted">${item.photo ? '店家實拍照' : '示意圖，實際餐點以店家為準'}</small></div></div>` : ''}
     <label class="f"><span>備註</span><input type="text" maxlength="60" data-input="of" data-f="note" value="${esc(f.note)}" placeholder="例：不要香菜、醬料分開"></label>
     ${f.prefill ? `<p class="hint">已自動帶入${f.seat === mySeat() ? '你' : '對方'}在「${esc(st.name)}」記住的客製與備註。</p>` : ''}
     ${f.seat === mySeat() ? `<label class="check"><input type="checkbox" data-change="ofRemember" ${f.remember ? 'checked' : ''} aria-label="儲存這家店的客製與備註"> 儲存</label>` : ''}
-    ${dup ? `<div class="banner err" style="margin-top:12px"><b>${esc(who(dup.cls, dup.seat))} 今天已經有訂單（${esc(dup.itemName)} x${dup.qty}）</b>同一次開單每位用餐者只能有一筆訂單，系統已阻擋重複新增。
-      <div class="row" style="margin-top:8px">${canEditOrder(dup) ? `<button class="btn sm" data-act="editOrder" data-id="${dup.id}">查看／修改既有訂單</button>` : `<span>此訂單由 ${esc(keyLabel(dup.orderedBy))} 建立，請聯絡對方修改。</span>`}</div></div>` : ''}
     <div class="submit-bar"><div class="total-line">金額 <span class="amt" id="ofTotal">${item ? money(item.price * (Number(f.qty) || 0)) : '$0'}</span>
       <div class="hint" id="ofItemName">${item ? esc(item.name) + ' x' + esc(f.qty) : '尚未選擇餐點'}</div></div>
-      <button class="btn lg" data-act="submitOrder" style="flex:0 1 180px">${editing ? '確認修改' : '確認送出'}</button></div>
+    <div class="order-actions">${editing ? '<button class="btn lg ghost" data-act="cancelEdit">放棄修改</button>' : ''}<button class="btn lg" data-act="submitOrder" style="flex:0 1 180px">${editing ? '確認修改' : '確認送出'}</button></div></div>
   </div>`;
 }
 function submitOrder() {
@@ -2940,8 +3144,6 @@ function submitOrder() {
   if (item.soldOut) return toast('此品項已售完，請重選', 'err');
   const qty = Number(f.qty);
   if (!Number.isInteger(qty) || qty < 1 || qty > 10) return toast('數量需為 1–10', 'err');
-  const dup = S.orders.find(o => o.sessionId === sess.id && o.cls === cls && o.seat === f.seat && o.status !== 'cancelled' && o.id !== f.editId);
-  if (dup) { UI.dupId = dup.id; render(); $('#orderForm')?.scrollIntoView({ block: 'end' }); return toast('此用餐者已有訂單，已阻擋重複新增', 'err'); }
   const custom = st.customizable ? compatibleOptions(f.custom.filter(c => st.customOptions.includes(c))) : [];
   const note = String(f.note || '').trim();
   let o;
@@ -2961,6 +3163,7 @@ function submitOrder() {
     const target = o.orderedBy === myKey() ? seatKey(o.cls, o.seat) : o.orderedBy;
     notify([target], `${who(S.user.cls, mySeat())} ${f.editId ? '修改了' : '為你代訂了'}訂單：${item.name} x${qty}（${who(o.cls, o.seat)}）。`, { page:'order', session:o.sessionId, order:o.id });
   }
+  (sess.orderFormHidden ||= {})[myKey()] = true;
   const msg = f.editId ? '已儲存修改' : '訂單已送出';
   UI.of = null;
   toast(`${msg}：${item.name} x${qty}，${money(item.price * qty)}`, 'ok'); render();
@@ -2974,7 +3177,10 @@ function cancelOrder(id) {
   if (!canWrite(sess)) { render(); return toast('已達 17:00 結單時間，系統拒絕本次異動', 'err'); }
   o.status = 'cancelled'; o.updatedAt = Date.now();
   if (o.orderedBy !== seatKey(o.cls, o.seat)) notify(orderKeys(o).filter(k => k !== myKey()), `${who(S.user.cls, mySeat())} 取消了訂單：${o.itemName}（${who(o.cls, o.seat)}）。`, { page:'order', session:o.sessionId, order:o.id });
-  if (UI.of && UI.of.editId === id) UI.of = null;
+  if (S.user.role === 'ta' || !sessOrders(sess.id).some(order => order.orderedBy === myKey())) {
+    (sess.orderFormHidden ||= {})[myKey()] = false;
+  }
+  if (UI.of?.editId === id) UI.of = null;
   toast('已取消訂單', 'ok'); render();
 }
 function confirmPrice(id) {
@@ -3010,37 +3216,39 @@ function reviewDeadline(order, session) {
   const delivered = reviewDelivery(order, session);
   return delivered == null ? null : delivered + REVIEW_PERIOD;
 }
-function viewReview() {
+function viewOrderReviews() {
   const cls = S.user.cls, seat = mySeat();
   const sessions = new Map(S.sessions.map(session => [session.id, session]));
   const list = S.orders.filter(o => o.cls === cls && o.seat === seat && o.status === 'ok')
     .map(o => ({o, s:sessions.get(o.sessionId)}))
     .map(row => ({...row, deadline:reviewDeadline(row.o,row.s)}))
-    .filter(row => row.deadline != null).sort((a,b) => b.deadline - a.deadline);
-  let html = `<section class="review-section" id="meal-reviews"><h2 tabindex="-1">餐後評論</h2><p class="muted">評論在發餐7天後將不能做填寫和更改，請盡快填寫。評論會更新店家的班級負評百分比與便當實拍照。</p>`;
-  if (!list.length) return html + empty('還沒有可評論的訂單', '餐點發放完成後，就可以在這裡按喜歡／不喜歡並上傳便當照片。') + '</section>';
-  html += `<div class="grid g2">${list.map(({ o, s, deadline }) => {
+    .filter(row => row.deadline != null && Date.now() < row.deadline)
+    .sort((a,b) => b.deadline - a.deadline);
+  if (!list.length) return '';
+  return `<section class="review-section" id="meal-reviews"><h2 tabindex="-1">餐後評論</h2><div class="review-cards">${list.map(({o, s, deadline}) => {
     const st = storeById(s.storeId), r = S.reviews.find(x => x.orderId === o.id);
-    const summary = `<div class="card-head"><h3>${esc(st?.name || '已刪除店家')}</h3>${r ? chip('已評論', 'ok') : chip('尚未評論', 'sys')}</div>
+    const canReview = Date.now() < deadline;
+    const rating = r ? ratingValue(r) : null;
+    const summary = `<div class="card-head"><div class="row"><h3>${esc(st?.name || '已刪除店家')}</h3>
+      ${rating ? `${stars(rating)} <span>${rating.toFixed(1)}</span>` : ''}</div>
+      ${r && canReview && !UI.rv[o.id] ? `<button class="btn sm ghost" data-act="rvEdit" data-id="${o.id}">編輯</button>` : ''}</div>
       <p class="muted"><time datetime="${esc(s.date)}">${fullDate(s.date)}</time>・${esc(o.itemName)} ×${o.qty}${orderDesc(o) ? '・' + esc(orderDesc(o)) : ''}</p>`;
-    if (Date.now() >= deadline) {
-      return `<div class="card stu">${summary}<p class="muted">已超過評論期限</p>
-        ${r ? `${chip(r.like ? '喜歡' : '不喜歡', r.like ? 'ok' : 'err')}
-          ${r.text ? `<p class="review-saved-text" data-user-content>${esc(r.text)}</p>` : ''}
-          ${r.photo ? `<img class="photo-prev" src="${esc(savedReviewImage(r).url)}" alt="評論餐點照片">` : ''}` : ''}</div>`;
+    if (!canReview || (r && !UI.rv[o.id])) {
+      return `<div class="card review-card" id="review-${o.id}">${summary}
+        ${r?.text ? `<p class="review-saved-text" data-user-content><b>評論：</b>${esc(r.text)}</p>` : ''}
+        ${r?.photo ? `<img class="review-saved-photo" src="${esc(savedReviewImage(r).url)}" alt="評論餐點照片">` : ''}
+        ${!canReview ? '<p class="muted">已超過評論期限</p>' : ''}</div>`;
     }
-    const st8 = UI.rv[o.id] || (UI.rv[o.id] = { like: r ? r.like : null, photo: r ? r.photo : '', text: r?.text || '' });
-    return `<div class="card stu" data-review-until="${deadline}">${summary}
+    const form = UI.rv[o.id] || (UI.rv[o.id] = {rating:null, photo:'', text:''});
+    return `<div class="card review-card" id="review-${o.id}" data-review-until="${deadline}">${summary}
       <p class="hint">可評論至 <time>${fullDateTime(deadline)}</time></p>
-      <div class="like-btns"><button class="like ${st8.like === true ? 'on' : ''}" data-act="rvLike" data-id="${o.id}" data-v="1">喜歡</button>
-        <button class="dislike ${st8.like === false ? 'on' : ''}" data-act="rvLike" data-id="${o.id}" data-v="0">不喜歡</button></div>
-      <div class="row" style="margin-top:12px">${st8.photo ? `<img class="photo-prev" src="${esc(reviewImage(st8.photo, o.itemName).url)}" alt="${reviewImage(st8.photo, o.itemName).demo ? '餐點示意圖' : '便當實拍照'}"><button class="btn sm ghost" data-act="rvPhotoDel" data-id="${o.id}">移除照片</button>` : ''}
-        <label class="btn sm ghost">${st8.photo ? '更換' : '上傳'}便當實拍照<input type="file" accept="image/*" data-change="rvPhoto" data-id="${o.id}" hidden></label>
+      <div class="star-picker" role="group" aria-label="餐點評分">${[1,2,3,4,5].map(value => `<button type="button" data-act="rvRate" data-id="${o.id}" data-v="${value}" class="${value <= form.rating ? 'on' : ''}" aria-label="${value} 顆星" aria-pressed="${value === form.rating}">★</button>`).join('')}</div>
+      <div class="row">${form.photo ? `<img class="photo-prev" src="${esc(reviewImage(form.photo, o.itemName).url)}" alt="餐點照片"><button class="btn sm ghost" data-act="rvPhotoDel" data-id="${o.id}">移除照片</button>` : ''}
+        <label class="btn sm ghost">${form.photo ? '更換' : '上傳'}便當實拍照<input type="file" accept="image/*" data-change="rvPhoto" data-id="${o.id}" hidden></label>
         <button class="btn sm ghost" data-act="rvSample" data-id="${o.id}">用範例照片</button></div>
-      <label class="f"><span>文字評論（選填）</span><textarea maxlength="400" rows="3" data-input="rvText" data-id="${o.id}" placeholder="分享餐點、份量或整體感受">${esc(st8.text)}</textarea></label>
-      <div class="row end" style="margin-top:12px"><button class="btn" data-act="rvSave" data-id="${o.id}">${r ? '更新評論' : '送出評論'}</button></div></div>`;
-  }).join('')}</div>`;
-  return html + '</section>';
+      <label class="f"><span>文字評論（選填）</span><textarea maxlength="400" rows="3" data-input="rvText" data-id="${o.id}" placeholder="分享餐點、份量或整體感受">${esc(form.text)}</textarea></label>
+      <div class="row end">${r ? `<button class="btn ghost" data-act="rvCancel" data-id="${o.id}">取消</button>` : ''}<button class="btn" data-act="rvSave" data-id="${o.id}">${r ? '更新評論' : '送出評論'}</button></div></div>`;
+  }).join('')}</div></section>`;
 }
 function saveReview(oid) {
   const o = S.orders.find(x => x.id === oid), st8 = UI.rv[oid];
@@ -3053,23 +3261,85 @@ function saveReview(oid) {
   }
   if (!st8) return;
   const reviewText = (st8.text || '').trim().slice(0, 400);
-  if (st8.like === null) return toast('請選擇喜歡或不喜歡', 'err');
+  if (!Number.isInteger(st8.rating) || st8.rating < 1 || st8.rating > 5) return toast('請選擇 1 至 5 顆星', 'err');
   let r = S.reviews.find(x => x.orderId === oid);
-  if (r) Object.assign(r, { like: st8.like, photo: st8.photo, text: reviewText, time: Date.now() });
-  else { r = { id: uid('rv'), orderId: oid, storeId: s.storeId, cls: o.cls, seat: o.seat, like: st8.like, photo: st8.photo, text: reviewText, time: Date.now() }; S.reviews.push(r); }
-  const p = negPct(s.storeId, o.cls);
-  toast(`評論已儲存，${storeById(s.storeId)?.name || '店家'} 目前班級負評 ${p}%`, 'ok'); render();
+  if (r) Object.assign(r, { rating: st8.rating, photo: st8.photo, text: reviewText, time: Date.now() });
+  else { r = { id: uid('rv'), orderId: oid, storeId: s.storeId, cls: o.cls, seat: o.seat, rating: st8.rating, photo: st8.photo, text: reviewText, time: Date.now() }; S.reviews.push(r); }
+  delete UI.rv[oid];
+  toast('評論已儲存', 'ok'); render();
+}
+
+function viewReview() {
+  const reviews = S.reviews.filter(r => r.cls === S.user.cls && r.seat === mySeat()).sort((a,b) => b.time - a.time);
+  return `<section class="review-section" id="meal-reviews" data-name-search-scope>
+    <div class="card-head"><div class="row"><h2 tabindex="-1">過往評論</h2>
+      ${disclosureButton('review-search', '依店家搜尋評論', SEARCH_ICON)}</div>
+      <button class="btn" data-act="newReview">＋新增評論</button></div>
+    ${searchInput('review-search', '依店家搜尋評論')}
+    <div class="review-cards">${reviews.map(r => {
+      const name = storeById(r.storeId)?.name || r.storeName || '已刪除店家';
+      const score = ratingValue(r), order = S.orders.find(o => o.id === r.orderId);
+      const session = order && S.sessions.find(s => s.id === order.sessionId);
+      const editable = order && Date.now() < reviewDeadline(order, session);
+      return `<article class="card review-card" data-name-result="${esc(name)}">
+        <div class="card-head"><div class="row"><h3>${esc(name)}</h3>${score ? stars(score) : ''}</div>
+          ${editable ? `<button class="btn sm ghost" data-act="editPastReview" data-id="${esc(r.id)}">編輯</button>` : ''}</div>
+        <p class="muted"><time>${fullDateTime(r.time)}</time>${order ? '・' + esc(order.itemName) + ' ×' + order.qty : ''}</p>
+        ${r.text ? `<p class="review-saved-text" data-user-content>${esc(r.text)}</p>` : ''}
+        ${r.photo ? `<img class="review-saved-photo" src="${esc(savedReviewImage(r).url)}" alt="評論餐點照片">` : ''}</article>`;
+    }).join('')}</div>
+    <p class="card muted" data-no-name-results>${reviews.length ? '找不到符合的評論。' : '目前還沒有評論。'}</p></section>`;
+}
+
+function reviewComposer(trigger, focus = '#review-store') {
+  const draft = UI.newReview;
+  const editing = Boolean(draft.orderId), st = storeById(draft.storeId);
+  const stores = [...S.stores].sort((a,b) => a.name.localeCompare(b.name, 'zh-Hant'));
+  openPanel(editing ? '編輯評論' : '新增評論', '', `
+    <label class="f"><span>店家名稱</span>
+      <select id="review-store" data-change="reviewStore" ${editing ? 'disabled' : ''}>
+        <option value="">請選擇店家</option>${stores.map(store => `<option value="${esc(store.id)}" ${store.id === draft.storeId ? 'selected' : ''}>${esc(store.name)}</option>`).join('')}
+      </select></label>
+    ${st ? `<div class="star-picker" role="group" aria-label="餐點評分">
+      ${[1,2,3,4,5].map(value => `<button type="button" data-act="reviewStar" data-v="${value}" class="${value <= draft.rating ? 'on' : ''}"
+        aria-label="${value} 顆星" aria-pressed="${value === draft.rating}">★</button>`).join('')}</div>
+      <div class="row review-upload">
+        <label class="btn sm ghost">${draft.photo ? '更換照片' : '上傳照片'}<input class="review-file" type="file" accept="image/*" data-change="reviewPhoto" aria-label="上傳照片"></label>
+        <label class="btn sm ghost">拍攝照片<input class="review-file" type="file" accept="image/*" capture="environment" data-change="reviewPhoto" aria-label="拍攝照片"></label>
+        ${draft.photo ? `<button class="btn sm ghost" data-act="reviewRemovePhoto">移除照片</button>
+          <img class="photo-prev" src="${esc(reviewImage(draft.photo, st.name).url)}" alt="評論照片預覽">` : ''}
+      </div>
+      <label class="f"><span>文字評論（選填）</span><textarea maxlength="400" rows="4" data-input="reviewText">${esc(draft.text)}</textarea></label>` : ''}
+    <div class="row end"><button class="btn ghost" data-act="closeModal">取消</button>
+      <button class="btn" data-act="reviewSave" ${st ? '' : 'disabled'}>${editing ? '更新評論' : '新增'}</button></div>`, trigger);
+  $(focus, $('#modal'))?.focus();
+}
+
+function submitStoreReview() {
+  const draft = UI.newReview, st = storeById(draft?.storeId);
+  if (S.user.role !== 'stu' || !st || draft.uploading) return;
+  if (!Number.isInteger(draft.rating) || draft.rating < 1 || draft.rating > 5) return toast('請選擇 1 至 5 顆星', 'err');
+  const fields = { rating:draft.rating, photo:draft.photo, text:draft.text.trim().slice(0, 400), time:Date.now() };
+  if (draft.orderId) {
+    const order = S.orders.find(o => o.id === draft.orderId && o.cls === S.user.cls && o.seat === mySeat());
+    const session = order && S.sessions.find(s => s.id === order.sessionId);
+    const review = S.reviews.find(r => r.orderId === draft.orderId && r.cls === S.user.cls && r.seat === mySeat());
+    if (!review || !order || Date.now() >= reviewDeadline(order, session)) return toast('已超過評論期限，無法儲存', 'err');
+    Object.assign(review, fields);
+  } else {
+    S.reviews.push({ id:uid('rv'), storeId:st.id, storeName:st.name, cls:S.user.cls, seat:mySeat(), ...fields });
+  }
+  ACT.closeModal();
+  render();
+  $('[data-act="newReview"]')?.focus();
+  toast('評論已儲存', 'ok');
 }
 
 /* 同學端・店家與評價 */
 function viewBrowse() {
   const cls = S.user.cls;
-  return `<h2>店家清單</h2><p class="muted">負評百分比 = 本班「不喜歡」評論數 ÷ 本班有效評論總數。尚無評論時顯示「尚無評價」。</p>
-    ${rankBoard(cls)}<div class="grid g3">${byRank(S.stores, cls).map(s => `<div class="card">${storeInfo(s, cls)}
-      <details><summary class="hint" style="cursor:pointer">菜單（${s.menu.length} 項）</summary>
-      <div class="food-grid">${s.menu.map(m => `<figure class="food-card">${foodThumb(m, 'food-img')}<figcaption><span>${esc(m.name)}</span><b>${money(m.price)}</b></figcaption></figure>`).join('')}</div></details></div>`).join('')}</div>
-    <p class="hint">餐點圖片：有「實拍照」的是助教上傳的照片，其餘為依品名產生的示意圖。</p>
-    <button class="btn ghost wish-entry" data-act="tab" data-id="wish">找不到想吃的？許願新店</button>`;
+  return `<div class="row between store-list-heading"><h2>店家清單</h2><button class="btn ghost wish-entry" data-act="tab" data-id="wish">許願新店</button></div>
+    ${storeRanking(cls)}<div class="store-management">${sortedStores(cls).map((st, i) => `<div class="card">${menuStoreCard(st, cls, st.menu, i + 1)}</div>`).join('')}</div>`;
 }
 
 /* =====================================================================
@@ -3433,6 +3703,9 @@ function renderAccount() {
   m.querySelector('input,button')?.focus();
 }
 function signIn(acc) {
+  UI.setupClass = null;
+  UI.drawTicket = null;
+  UI.expanded = {}; UI.search = {}; UI.newReview = null;
   S.session = acc.id;
   UI.tab[acc.role] = UI.afterOrderLogin || acc.role === 'stu' ? 'order' : 'setup';
   UI.orderSessionId = null;
@@ -3508,7 +3781,7 @@ function managementTabs(current) {
     }).join('') + '</nav>';
 }
 
-const EN = {"班級歷史訂單紀錄":"Class order history","查看班級歷史訂單紀錄":"View class order history","本班目前沒有歷史訂單。":"There are no past orders for this class.","店家資料已移除":"Store record removed","助教 A":"TA A","助教 B":"TA B","A 班同學 1 號":"Class A student 1","B 班同學 1 號":"Class B student 1","選擇座號":"Choose seat number","評論在發餐7天後將不能做填寫和更改，請盡快填寫。評論會更新店家的班級負評百分比與便當實拍照。":"Post or edit your review within seven days after distribution. Reviews update class ratings and meal photos.","已超過評論期限":"Review period ended","已超過評論期限，無法儲存":"The review period has ended","可評論至":"Review by","登入點餐簿":"Sign in to Mealbook","登入後即可查看並使用功能。":"Sign in to see and use the app.","回登入":"Back to sign-in","拒絕併單申請":"Decline group order request","拒絕原因（選填）":"Reason for declining (optional)","確認拒絕":"Decline request","店家負評":"Negative store reviews","已結單：表單鎖定，僅可查看":"Orders closed. View only.","儲存":"Save","儲存這家店的客製與備註":"Save preferences for this store","姓名（請寫全名）":"Name (enter your full name)","請先登入會員":"Sign in to order","登入後即可新增、修改或取消訂單。":"Sign in to place, edit, or cancel orders.","登入訂餐":"Sign in to order","示範帳號":"Demo accounts","助教示範":"TA demo","同學示範":"Student demo","選擇身分即可帶入帳號與密碼。":"Choose a demo role to fill in its username and password.","帳號":"Username","訂單明細":"Order details","搜尋姓名、座號或餐點":"Search by name, seat, or meal","沒有符合的訂單。":"No matching orders.","柔和科技藍":"Soft Blue","鼠尾草綠":"Sage Green","柔霧暖橘":"Soft Orange","灰調紫":"Muted Purple","柔和石墨灰":"Soft Slate","灰調玫瑰粉（選配）":"Muted Rose (optional)","停用":"Off","點餐簿": "Mealbook", "首頁": "Home", "管理": "Manage", "結單": "Checkout", "訂餐": "Order", "設定": "Settings", "點餐": "Order", "評論": "Reviews", "店家": "Stores", "會員中心": "Account center", "會員帳號": "Account", "查看訂餐紀錄": "View order history", "訂餐紀錄": "Order history", "目前沒有訂餐紀錄。": "You have no past orders.", "編輯個人資料": "Edit profile", "更換頭像": "Change avatar", "移除頭像": "Remove avatar", "暱稱": "Nickname", "手機": "Mobile", "信箱": "Email", "儲存個人資料": "Save profile", "個人資料已儲存": "Profile saved", "切換使用者": "Switch user", "‹ 回會員中心": "‹ Account center", "登入後可編輯個人資料，也可使用目前的示範身分查看紀錄。": "Sign in to edit your profile, or view orders for the current demo identity.", "登入／註冊": "Sign in / Sign up", "登入": "Sign in", "登出": "Sign out", "註冊": "Sign up", "註冊並登入": "Create account", "註冊新帳號": "Create an account", "建立帳號後會自動登入": "You will be signed in after registration", "歡迎回到點餐簿": "Welcome back to Mealbook", "帳號": "Username", "密碼": "Password", "姓名": "Name", "我是": "Role", "班級": "Class", "同學": "Student", "助教": "Teaching assistant", "座號": "Seat number", "帳號（3–20 個英數字）": "Username (3–20 letters or digits)", "密碼（至少 6 碼）": "Password (at least 6 characters)", "再次輸入密碼": "Confirm password", "聯絡電話（匯出訂單用）": "Contact phone for order export", "新班級代號（1–4 個英數字，例：C）": "New class code (1–4 letters or digits)", "還沒有帳號？": "New to Mealbook?", "立即註冊": "Sign up now", "示範用：帳號資料只存在這個瀏覽器，密碼以雜湊保存、不會上傳，請勿使用真實常用密碼。": "Demo accounts are stored in this browser. Passwords are hashed locally. Use a demo password.", "帳號或密碼錯誤": "Incorrect username or password", "取消": "Cancel", "關閉": "Close", "通知中心": "Notifications", "小鈴鐺通知中心": "Notifications", "全部已讀": "Mark all as read", "目前沒有通知。": "No notifications.", "聊天室": "Chat", "送出": "Send", "班級公告": "Class announcements", "公告欄": "Announcements", "公告欄設定": "Announcement settings", "公告欄管理": "Manage announcements", "新增公告": "Post announcement", "目前沒有公告。": "No announcements.", "刪除": "Delete", "上移": "Move up", "常用公告": "Saved announcements", "把輸入內容存成常用": "Save as a template", "尚無常用公告": "No saved announcements", "輸入新公告內容，或點下方常用公告帶入": "Write an announcement or choose a saved template", "點一下常用公告會帶入輸入框，可修改後再按「新增公告」。新增時會以小鈴鐺通知同學。": "Choose a saved template, edit it if needed, then post it to notify the class.", "開單設定": "Configure today's order", "發布": "Publish", "隨機抽籤": "Random pick", "手動選店": "Choose a store", "地圖找店": "Find nearby stores", "店家清單": "Store directory", "店家排名": "Store rankings", "抽籤結果": "Random pick result", "選擇這家": "Choose this store", "確認此店家": "Confirm store", "再抽一次": "Pick again", "請先新增店家。": "Add a store first.", "地址未填寫": "Address unavailable", "同學評價": "Class reviews", "本班負評": "Negative reviews", "尚無評價": "No ratings yet", "評論與照片": "Reviews and photos", "本班還沒有評論。": "No reviews from this class yet.", "示意圖": "Illustration", "餐點示意圖": "Meal illustration", "店家照片，可水平捲動": "Store photos, scroll horizontally", "向右捲動照片": "Scroll photos to the right", "查看評論餐點照片": "View review photo", "今日可訂品項": "Today's available items", "全選": "Select all", "取消全選": "Clear selection", "只選熱銷前 3": "Top 3 items only", "清除": "Clear", "增加品項": "Add an item", "新增並勾選": "Add and select", "新品項名稱": "New item name", "新品項價格": "New item price", "品名，例：滷排骨飯": "Item name, e.g. braised pork with rice", "價格": "Price", "跨班團購": "Cross-class group order", "跨班級團購與併單": "Cross-class group orders", "查看申請": "View requests", "‹ 回上頁": "‹ Back", "向其他班提出併單申請": "Request access to another class", "主訂班級": "Host class", "申請說明（選填）": "Message (optional)", "送出併單申請": "Send request", "收到的併單申請": "Incoming requests", "今日沒有收到申請。": "No requests today.", "待確認": "Pending", "已同意": "Approved", "已拒絕": "Rejected", "核准點餐權限": "Approve ordering access", "拒絕": "Reject", "撤回": "Withdraw", "各班獨立開單。獲准後，申請班可向受理班的店家點餐，訂單由開單班彙整。反向權限需另行申請。": "Each class publishes its own order. Approval gives the requesting class access to the host's menu. Reverse access requires a separate request.", "開單中管理": "Active orders", "店家管理": "Manage stores", "許願審核": "Store requests", "管理功能": "Management sections", "今日品項：售完與價格異動": "Availability and price changes", "標記售完會通知已點該品項的同學重選；調價會通知受影響同學核對新價格。只有受影響者需要做更改。": "Sold-out items prompt affected students to choose again. Price changes prompt them to confirm the new price. Only affected students need to act.", "品項": "Item", "目前價格": "Current price", "調整價格": "Change price", "已訂份數": "Quantity ordered", "供應狀態": "Availability", "調價": "Update price", "售完": "Sold out", "標記售完": "Mark sold out", "恢復供應": "Restock", "加開品項：": "Add a menu item", "加入並推播": "Add and notify", "結單前提醒": "Order reminders", "提醒他": "Remind", "今日尚未開單": "Orders have not opened today", "前往開單設定": "Go to Home", "請先到「開單設定」選店並發布開單。": "Choose a store and publish an order from Home.", "訂單明細": "Order details", "日期": "Date", "目前狀態": "Status", "狀態": "Status", "下單者": "Ordered by", "數量": "Quantity", "單價": "Unit price", "小計": "Subtotal", "金額": "Total", "客製／備註": "Options / Notes", "店家人氣排名": "Store popularity", "依歷史訂購份數排序": "Ranked by historical portions", "尚無訂購紀錄": "No orders yet", "評分": "Rating", "訂購次數": "Order sessions", "距離": "Distance", "尚無座標": "Location unavailable", "依目前位置估算直線距離。": "Straight-line distance from your current location.", "依學校預設位置估算直線距離。": "Straight-line distance from the school.", "Google 地圖找附近店家": "Find nearby stores", "附近餐廳": "Nearby restaurants", "重新定位": "Locate me", "在 Google 地圖開啟": "Open in Google Maps", "開啟 Google 地圖": "Google Maps", "在地圖上看": "Show on map", "返回開單設定": "Back to Home", "返回店家管理": "Back to store management", "定位中…": "Getting your location…", "目前位置": "Current location", "使用預設位置": "Using default location", "示範資料": "Demo results", "搜尋範圍": "Search radius", "搜尋附近店家中…": "Searching for restaurants…", "匯入店家": "Import store", "匯入店家與菜單": "Import store and menu", "已在店家清單": "Already in directory", "選這家開單": "Choose for today's order", "新增店家": "Add store", "編輯檔案／菜單": "Edit store and menu", "店家檔案": "Store details", "店家名稱": "Store name", "地址": "Address", "電話": "Phone", "營業時間": "Opening hours", "店家習性": "Store notes", "提供客製": "Custom options available", "不提供客製": "No custom options", "未提供 LINE": "LINE unavailable", "LINE 訂餐／官方帳號連結": "LINE ordering link", "Google Maps 連結": "Google Maps link", "Google Maps 評價": "Google Maps reviews", "菜單": "Menu", "實拍照": "Photo", "結單統計與下單": "Checkout and order summary", "訂餐進行中": "Orders open", "匯出並下單": "Export and place order", "店家確認接單": "Store confirmation", "依班級座號發放": "Distribute by class and seat", "依班級、座號發放": "Distribute by class and seat", "發放": "Distributed", "應收": "Amount due", "發放完成": "Distribution complete", "全部發放完成，通知同學評論": "Complete distribution and request reviews", "封存今日，準備下次開單": "Archive today's orders", "核對並編輯下單資訊": "Review delivery details", "助教姓名": "Contact name", "聯絡電話": "Contact phone", "送達地址": "Delivery address", "送達日期": "Delivery date", "送達時間": "Delivery time", "產生格式化訂單": "Generate order summary", "一鍵複製": "Copy", "下載 Excel（CSV）": "Download CSV", "列印／存成 PDF": "Print / Save PDF", "等待店家確認接單": "Waiting for confirmation", "店家已確認接單": "Store confirmed", "尚未回覆，記錄追蹤": "Log follow-up", "結單統計": "Checkout summary", "今日點餐": "Today's order", "我要訂餐": "Place an order", "本班店家": "My class store", "我的訂單（含代訂）": "My orders, including orders for others", "你今天還沒有訂單。": "You have no orders today.", "新增訂單": "New order", "修改訂單": "Edit order", "放棄修改": "Discard changes", "用餐者（請假同學可代訂）": "Diner (you can order for a classmate)", "選擇餐點": "Choose a meal", "客製選項": "Custom options", "飯量與換菜選項擇一。": "Choose one rice or substitution option.", "備註": "Notes", "記住我在這家店的客製與備註，下次自動帶入": "Remember my options and notes for this store", "尚未選擇餐點": "No meal selected", "確認送出": "Place order", "確認修改": "Save changes", "取消訂單": "Cancel order", "修改": "Edit", "重選餐點": "Choose another meal", "換餐": "Change meal", "本人": "Self", "餐後評論": "Meal reviews", "已評論": "Reviewed", "尚未評論": "Not reviewed", "喜歡": "Like", "不喜歡": "Dislike", "文字評論（選填）": "Written review (optional)", "分享餐點、份量或整體感受": "Share your thoughts on the meal, portion, or experience", "用範例照片": "Use sample image", "移除照片": "Remove photo", "上傳便當實拍照": "Upload meal photo", "更換便當實拍照": "Replace meal photo", "更新評論": "Update review", "送出評論": "Post review", "還沒有可評論的訂單": "No orders to review yet", "新店許願": "Suggest a store", "找不到想吃的？許願新店": "Suggest a new store", "提交新店許願": "Suggest a store", "我的許願進度": "My suggestions", "菜單（每行「品名 價格」）": "Menu (item and price per line)", "是否提供客製化": "Accepts custom requests", "不確定": "Unknown", "有": "Yes", "無": "No", "推薦理由／備註": "Reason / Notes", "送出許願": "Send suggestion", "還沒有提交過許願。": "No suggestions yet.", "用範例菜單圖片": "Use a sample menu", "補充資料": "Add information", "取消補件": "Cancel edit", "送出補件，重新送審": "Resubmit suggestion", "新店許願審核": "Review store suggestions", "請補件": "Request more information", "通過並建檔": "Approve and add store", "不通過": "Reject", "語言與時間格式": "Language and time format", "介面語言": "Interface language", "時間格式": "Time format", "繁體中文": "Traditional Chinese", "24 小時制": "24-hour clock", "12 小時制": "12-hour clock", "密碼與安全": "Password and security", "修改密碼": "Change password", "目前密碼": "Current password", "新密碼（至少 6 碼）": "New password (at least 6 characters)", "確認新密碼": "Confirm new password", "更新密碼": "Update password", "密碼已更新": "Password updated", "目前密碼不正確": "Incorrect current password", "介面與顯示偏好": "Appearance", "深色／淺色": "Appearance mode", "跟隨系統": "System default", "淺色模式": "Light", "深色模式": "Dark", "字型大小": "Font size", "標準": "Default", "大": "Large", "特大": "Extra large", "護眼／夜燈": "Night light", "夜燈調整此頁的顯示色溫。": "Night light adjusts the color temperature of this page.", "暖色": "Warm", "更暖": "Warmer", "介面配色": "Accent color", "經典科技藍": "Classic Blue", "沉穩森林綠": "Emerald Green", "活力暖橘色": "Warm Orange", "優雅靛紫": "Royal Indigo", "極簡石墨黑": "Monochrome Slate", "柔和玫瑰粉（選配）": "Rose (optional)", "通知偏好": "Notification preferences", "訂餐與餐點異動": "Orders and changes", "帳號動態": "Account activity", "許願進度": "Suggestion updates", "裝置與系統權限": "Device permissions", "GPS 定位": "GPS location", "測試定位": "Test location", "相簿存取": "Photo access", "選取測試照片": "Choose a test photo", "權限由瀏覽器管理。選取的測試照片不會儲存。": "Permissions are managed by your browser. The test photo is not saved.", "已允許": "Allowed", "未允許": "Denied", "尚未詢問": "Not requested yet", "由瀏覽器管理": "Managed by the browser", "查詢中": "Checking", "關於與法務資訊": "About and legal", "檢查更新": "Check for updates", "服務條款": "Terms of service", "隱私權政策": "Privacy policy", "刪除帳號": "Delete account", "確認刪除帳號": "Confirm account deletion", "登出或刪除帳號": "Sign out or delete account", "這是單檔 HTML 版本。請以新版檔案替換目前檔案進行更新。": "This is a standalone HTML file. Replace it with a newer file to update.", "點餐簿為班級訂餐示範工具。助教需自行核對品項、金額與配送資料，再向店家確認。付費、付款與取消均依店家實際約定。": "Mealbook is a class ordering demo. Verify items, totals, and delivery details with the store. The store sets its own payment and cancellation terms.", "帳號、訂單、評論、通知與上傳照片保存在目前瀏覽器。定位僅在使用定位功能時請求，地圖及 Places 查詢由 Google 提供。瀏覽器的清除網站資料功能可移除本機資料。": "Accounts, orders, reviews, notifications, and photos are stored in this browser. Location is requested when you use location tools. Google provides maps and Places search. Clear your site data to erase local data.", "刪除本機會員帳號、聯絡資料及頭像。班級訂單和評論仍會保留。": "Deletes the local account, contact details, and avatar. Class orders and reviews are retained.", "示範控制": "Demo controls", "更多示範設定": "More demo settings", "使用模擬時間": "Use demo time", "模擬時間": "Demo time", "重設示範資料": "Reset demo data", "切換身分": "Switch demo identity", "身分": "Identity", "現在": "Now", "顯示版型": "Layout", "手機版": "Mobile layout", "PC 版": "PC layout", "跳至主要內容": "Skip to main content", "功能分頁": "Main navigation", "已開單": "Orders open", "未開單": "Orders not open", "已結單": "Orders closed", "已取消": "Cancelled", "待重選": "Choose again", "待確認新價": "Confirm new price", "有效": "Active", "總計": "Total", "份數": "Portions", "客製／備註明細": "Options and notes", "本班發放明細": "Class distribution list", "店家檔案含地址、電話、Google Maps、LINE 訂餐連結、客製設定與合作習性備註。": "Store records include address, phone, Google Maps, LINE, meal options, and delivery notes.", "負評百分比 = 本班「不喜歡」評論數 ÷ 本班有效評論總數。尚無評論時顯示「尚無評價」。": "The negative percentage is the share of reviews from this class marked Dislike.", "餐點圖片：有「實拍照」的是助教上傳的照片，其餘為依品名產生的示意圖。": "Photos are supplied by teaching assistants. Other meal images are illustrations.", "每筆已完成的訂單只有一筆評論，可隨時回來修改。評論會更新店家的班級負評百分比與便當實拍照。": "Each completed order can have one review. You can edit it later. Reviews update the class rating and gallery.", "餐點發放完成後，就可以在這裡按喜歡／不喜歡並上傳便當照片。": "Once your meal is distributed, rate it, write a review, or share a photo.", "想吃附近的店？提供店家資訊給助教審核，進度會同步顯示在你與助教的小鈴鐺。": "Suggest a store for your teaching assistant to review. Both of you receive updates in Notifications.", "定位後列出附近可訂餐的店家，點「匯入」會帶入店家資料與菜單草稿，核對後儲存就能用來開單。": "Find restaurants nearby. Import a store, verify its details and menu, and save it to use for orders.", "未設定 Google Maps API 金鑰，清單為模擬的附近店家與菜單（實際位置以地圖為準）；地圖本身是真實的 Google 地圖，可直接查看附近餐廳。": "The list shows demo stores when Places data is unavailable. Use the Google map for real-world locations.", "Google 地圖不提供菜單，匯入後可上傳菜單圖片用 AI 辨識。": "Google's results do not include menus. Add the menu after importing the store.", "進階：使用真實 Google 地點資料": "Advanced: use live Google Places results", "儲存並重新搜尋": "Save and search again", "清除金鑰": "Clear key", "瀏覽器詢問位置權限時請按「允許」；若拒絕會改用預設位置（學校）。": "Allow location access if prompted. If denied, the app uses the school's location.", "先到「開單設定」選店並發布開單，助教就能和同學一起訂餐。": "Choose a store and publish an order from Home so your class can start ordering.", "助教選定店家並發布開單後，小鈴鐺會通知你。": "You will receive a notification when your teaching assistant opens ordering.", "請重選可訂餐點或取消訂單。": "Choose another available item or cancel the order.", "請確認新價、換餐或取消。": "Confirm the new price, change the meal, or cancel.", "請選擇喜歡或不喜歡": "Choose Like or Dislike.", "餐點示意": "Meal illustration", "今日沒有收到其他班的併單申請。": "No incoming requests today.", "助教也可以一起訂餐": "Teaching assistants can place orders", "助教的訂單會和同學一起統計、匯出，名單上座號顯示「助教」；也可以替請假的同學代訂。": "Your order is included with class orders. You can also order for a classmate.", "例外：結單時仍未處理的售完／調價訂單": "Unresolved orders at checkout", "店家仍可供應，保留": "Keep order; stock available", "以新價保留": "Keep at new price", "取消此單": "Cancel this order", "各班分袋（匯出時以「下面另一袋」區隔）": "Separate orders into bags by class", "格式化訂單（可再微調後複製）": "Formatted order (edit before copying)", "已向店家送出訂單？": "Have you placed the order?", "已用 LINE 下單": "Ordered via LINE", "已用電話下單": "Ordered by phone", "店家已接單": "Store confirmed", "聯繫店家 LINE": "Contact on LINE", "致電店家": "Call store", "再次複製訂單": "Copy order again", "取餐前查看配送備註": "Review delivery notes", "輸入訊息，按 Enter 送出": "Type a message and press Enter", "還沒有訊息，打個招呼吧！": "No messages yet. Say hello!", "帳號已刪除": "Account deleted", "搜尋店家": "Search restaurants", "輸入店名或地址": "Search by name or address", "找不到符合的店家。": "No matching restaurants.", "選取 HTML 檔案比對版本": "Compare with another HTML file", "目前版本": "Current version", "無法辨識所選檔案的點餐簿版本": "Mealbook version could not be read from this file", "已成功開啟相簿選擇器": "Photo picker opened", "已取得定位": "Location detected"};
+const EN = {"班級歷史訂單紀錄":"Class order history","查看班級歷史訂單紀錄":"View class order history","本班目前沒有歷史訂單。":"There are no past orders for this class.","店家資料已移除":"Store record removed","助教 A":"TA A","助教 B":"TA B","A 班同學 1 號":"Class A student 1","B 班同學 1 號":"Class B student 1","選擇座號":"Choose seat number","評論在發餐7天後將不能做填寫和更改，請盡快填寫。評論會更新店家的班級負評百分比與便當實拍照。":"Post or edit your review within seven days after distribution. Reviews update class ratings and meal photos.","已超過評論期限":"Review period ended","已超過評論期限，無法儲存":"The review period has ended","可評論至":"Review by","登入點餐簿":"Sign in to Mealbook","登入後即可查看並使用功能。":"Sign in to see and use the app.","回登入":"Back to sign-in","拒絕併單申請":"Decline group order request","拒絕原因（選填）":"Reason for declining (optional)","確認拒絕":"Decline request","店家負評":"Negative store reviews","已結單：表單鎖定，僅可查看":"Orders closed. View only.","儲存":"Save","儲存這家店的客製與備註":"Save preferences for this store","姓名（請寫全名）":"Name (enter your full name)","請先登入會員":"Sign in to order","登入後即可新增、修改或取消訂單。":"Sign in to place, edit, or cancel orders.","登入訂餐":"Sign in to order","示範帳號":"Demo accounts","助教示範":"TA demo","同學示範":"Student demo","選擇身分即可帶入帳號與密碼。":"Choose a demo role to fill in its username and password.","帳號":"Username","訂單明細":"Order details","搜尋姓名、座號或餐點":"Search by name, seat, or meal","沒有符合的訂單。":"No matching orders.","柔和科技藍":"Soft Blue","鼠尾草綠":"Sage Green","柔霧暖橘":"Soft Orange","灰調紫":"Muted Purple","柔和石墨灰":"Soft Slate","灰調玫瑰粉（選配）":"Muted Rose (optional)","停用":"Off","點餐簿": "Mealbook", "首頁": "Home", "管理": "Manage", "結單": "Checkout", "訂餐": "Order", "設定": "Settings", "點餐": "Order", "評論": "Reviews", "店家": "Stores", "會員中心": "Account center", "會員帳號": "Account", "查看訂餐紀錄": "View order history", "訂餐紀錄": "Order history", "目前沒有訂餐紀錄。": "You have no past orders.", "編輯個人資料": "Edit profile", "更換頭像": "Change avatar", "移除頭像": "Remove avatar", "暱稱": "Nickname", "手機": "Mobile", "信箱": "Email", "儲存個人資料": "Save profile", "個人資料已儲存": "Profile saved", "切換使用者": "Switch user", "‹ 回會員中心": "‹ Account center", "登入後可編輯個人資料，也可使用目前的示範身分查看紀錄。": "Sign in to edit your profile, or view orders for the current demo identity.", "登入／註冊": "Sign in / Sign up", "登入": "Sign in", "登出": "Sign out", "註冊": "Sign up", "註冊並登入": "Create account", "註冊新帳號": "Create an account", "建立帳號後會自動登入": "You will be signed in after registration", "歡迎回到點餐簿": "Welcome back to Mealbook", "帳號": "Username", "密碼": "Password", "姓名": "Name", "我是": "Role", "班級": "Class", "同學": "Student", "助教": "Teaching assistant", "座號": "Seat number", "帳號（3–20 個英數字）": "Username (3–20 letters or digits)", "密碼（至少 6 碼）": "Password (at least 6 characters)", "再次輸入密碼": "Confirm password", "聯絡電話（匯出訂單用）": "Contact phone for order export", "新班級代號（1–4 個英數字，例：C）": "New class code (1–4 letters or digits)", "還沒有帳號？": "New to Mealbook?", "立即註冊": "Sign up now", "示範用：帳號資料只存在這個瀏覽器，密碼以雜湊保存、不會上傳，請勿使用真實常用密碼。": "Demo accounts are stored in this browser. Passwords are hashed locally. Use a demo password.", "帳號或密碼錯誤": "Incorrect username or password", "取消": "Cancel", "關閉": "Close", "通知中心": "Notifications", "小鈴鐺通知中心": "Notifications", "全部已讀": "Mark all as read", "目前沒有通知。": "No notifications.", "聊天室": "Chat", "送出": "Send", "班級公告": "Class announcements", "公告欄": "Announcements", "公告欄設定": "Announcement settings", "公告欄管理": "Manage announcements", "新增公告": "Post announcement", "目前沒有公告。": "No announcements.", "刪除": "Delete", "上移": "Move up", "常用公告": "Saved announcements", "把輸入內容存成常用": "Save as a template", "尚無常用公告": "No saved announcements", "輸入新公告內容，或點下方常用公告帶入": "Write an announcement or choose a saved template", "點一下常用公告會帶入輸入框，可修改後再按「新增公告」。新增時會以小鈴鐺通知同學。": "Choose a saved template, edit it if needed, then post it to notify the class.", "開單設定": "Configure today's order", "發布": "Publish", "隨機抽籤": "Random pick", "手動選店": "Choose a store", "地圖找店": "Find nearby stores", "店家清單": "Store directory", "店家排名": "Store rankings", "抽籤結果": "Random pick result", "選擇這家": "Choose this store", "確認此店家": "Confirm store", "再抽一次": "Pick again", "請先新增店家。": "Add a store first.", "地址未填寫": "Address unavailable", "同學評價": "Class reviews", "本班負評": "Negative reviews", "尚無評價": "No ratings yet", "評論與照片": "Reviews and photos", "本班還沒有評論。": "No reviews from this class yet.", "示意圖": "Illustration", "餐點示意圖": "Meal illustration", "店家照片，可水平捲動": "Store photos, scroll horizontally", "向右捲動照片": "Scroll photos to the right", "查看評論餐點照片": "View review photo", "今日可訂品項": "Today's available items", "全選": "Select all", "取消全選": "Clear selection", "只選熱銷前 3": "Top 3 items only", "清除": "Clear", "增加品項": "Add an item", "新增並勾選": "Add and select", "新品項名稱": "New item name", "新品項價格": "New item price", "品名，例：滷排骨飯": "Item name, e.g. braised pork with rice", "價格": "Price", "跨班團購": "Cross-class group order", "跨班級團購與併單": "Cross-class group orders", "查看申請": "View requests", "‹ 回上頁": "‹ Back", "向其他班提出併單申請": "Request access to another class", "主訂班級": "Host class", "申請說明（選填）": "Message (optional)", "送出併單申請": "Send request", "收到的併單申請": "Incoming requests", "今日沒有收到申請。": "No requests today.", "待確認": "Pending", "已同意": "Approved", "已拒絕": "Rejected", "核准點餐權限": "Approve ordering access", "拒絕": "Reject", "撤回": "Withdraw", "各班獨立開單。獲准後，申請班可向受理班的店家點餐，訂單由開單班彙整。反向權限需另行申請。": "Each class publishes its own order. Approval gives the requesting class access to the host's menu. Reverse access requires a separate request.", "開單中管理": "Active orders", "店家管理": "Manage stores", "許願審核": "Store requests", "管理功能": "Management sections", "今日品項：售完與價格異動": "Availability and price changes", "標記售完會通知已點該品項的同學重選；調價會通知受影響同學核對新價格。只有受影響者需要做更改。": "Sold-out items prompt affected students to choose again. Price changes prompt them to confirm the new price. Only affected students need to act.", "品項": "Item", "目前價格": "Current price", "調整價格": "Change price", "已訂份數": "Quantity ordered", "供應狀態": "Availability", "調價": "Update price", "售完": "Sold out", "標記售完": "Mark sold out", "恢復供應": "Restock", "加開品項：": "Add a menu item", "加入並推播": "Add and notify", "結單前提醒": "Order reminders", "提醒他": "Remind", "今日尚未開單": "Orders have not opened today", "前往開單設定": "Go to Home", "請先到「開單設定」選店並發布開單。": "Choose a store and publish an order from Home.", "訂單明細": "Order details", "日期": "Date", "目前狀態": "Status", "狀態": "Status", "下單者": "Ordered by", "數量": "Quantity", "單價": "Unit price", "小計": "Subtotal", "金額": "Total", "客製／備註": "Options / Notes", "店家人氣排名": "Store popularity", "依歷史訂購份數排序": "Ranked by historical portions", "尚無訂購紀錄": "No orders yet", "評分": "Rating", "訂購次數": "Order sessions", "距離": "Distance", "尚無座標": "Location unavailable", "依目前位置估算直線距離。": "Straight-line distance from your current location.", "依學校預設位置估算直線距離。": "Straight-line distance from the school.", "Google 地圖找附近店家": "Find nearby stores", "附近餐廳": "Nearby restaurants", "重新定位": "Locate me", "在 Google 地圖開啟": "Open in Google Maps", "開啟 Google 地圖": "Google Maps", "在地圖上看": "Show on map", "返回開單設定": "Back to Home", "返回店家管理": "Back to store management", "定位中…": "Getting your location…", "目前位置": "Current location", "使用預設位置": "Using default location", "示範資料": "Demo results", "搜尋範圍": "Search radius", "搜尋附近店家中…": "Searching for restaurants…", "匯入店家": "Import store", "匯入店家與菜單": "Import store and menu", "已在店家清單": "Already in directory", "選這家開單": "Choose for today's order", "新增店家": "Add store", "編輯檔案／菜單": "Edit store and menu", "店家檔案": "Store details", "店家名稱": "Store name", "地址": "Address", "電話": "Phone", "營業時間": "Opening hours", "店家習性": "Store notes", "提供客製": "Custom options available", "不提供客製": "No custom options", "未提供 LINE": "LINE unavailable", "LINE 訂餐／官方帳號連結": "LINE ordering link", "Google Maps 連結": "Google Maps link", "Google Maps 評價": "Google Maps reviews", "菜單": "Menu", "實拍照": "Photo", "結單統計與下單": "Checkout and order summary", "訂餐進行中": "Orders open", "匯出並下單": "Export and place order", "店家確認接單": "Store confirmation", "依班級座號發放": "Distribute by class and seat", "依班級、座號發放": "Distribute by class and seat", "發放": "Distributed", "應收": "Amount due", "發放完成": "Distribution complete", "全部發放完成，通知同學評論": "Complete distribution and request reviews", "封存今日，準備下次開單": "Archive today's orders", "核對並編輯下單資訊": "Review delivery details", "助教姓名": "Contact name", "聯絡電話": "Contact phone", "送達地址": "Delivery address", "送達日期": "Delivery date", "送達時間": "Delivery time", "產生格式化訂單": "Generate order summary", "一鍵複製": "Copy", "下載 Excel（CSV）": "Download CSV", "列印／存成 PDF": "Print / Save PDF", "等待店家確認接單": "Waiting for confirmation", "店家已確認接單": "Store confirmed", "尚未回覆，記錄追蹤": "Log follow-up", "結單統計": "Checkout summary", "今日點餐": "Today's order", "我要訂餐": "Place an order", "本班店家": "My class store", "我的訂單（含代訂）": "My orders, including orders for others", "你今天還沒有訂單。": "You have no orders today.", "新增訂單": "New order", "修改訂單": "Edit order", "放棄修改": "Discard changes", "用餐者（請假同學可代訂）": "Diner (you can order for a classmate)", "選擇餐點": "Choose a meal", "客製選項": "Custom options", "飯量與換菜選項擇一。": "Choose one rice or substitution option.", "備註": "Notes", "記住我在這家店的客製與備註，下次自動帶入": "Remember my options and notes for this store", "尚未選擇餐點": "No meal selected", "確認送出": "Place order", "確認修改": "Save changes", "取消訂單": "Cancel order", "修改": "Edit", "重選餐點": "Choose another meal", "換餐": "Change meal", "本人": "Self", "餐後評論": "Meal reviews", "已評論": "Reviewed", "尚未評論": "Not reviewed", "喜歡": "Like", "不喜歡": "Dislike", "文字評論（選填）": "Written review (optional)", "分享餐點、份量或整體感受": "Share your thoughts on the meal, portion, or experience", "用範例照片": "Use sample image", "移除照片": "Remove photo", "上傳便當實拍照": "Upload meal photo", "更換便當實拍照": "Replace meal photo", "更新評論": "Update review", "送出評論": "Post review", "還沒有可評論的訂單": "No orders to review yet", "新店許願": "Suggest a store", "找不到想吃的？許願新店": "Suggest a new store", "提交新店許願": "Suggest a store", "我的許願進度": "My suggestions", "菜單（每行「品名 價格」）": "Menu (item and price per line)", "是否提供客製化": "Accepts custom requests", "不確定": "Unknown", "有": "Yes", "無": "No", "推薦理由／備註": "Reason / Notes", "送出許願": "Send suggestion", "還沒有提交過許願。": "No suggestions yet.", "用範例菜單圖片": "Use a sample menu", "補充資料": "Add information", "取消補件": "Cancel edit", "送出補件，重新送審": "Resubmit suggestion", "新店許願審核": "Review store suggestions", "請補件": "Request more information", "通過並建檔": "Approve and add store", "不通過": "Reject", "語言與時間格式": "Language and time format", "介面語言": "Interface language", "時間格式": "Time format", "繁體中文": "Traditional Chinese", "24 小時制": "24-hour clock", "12 小時制": "12-hour clock", "密碼與安全": "Password and security", "修改密碼": "Change password", "目前密碼": "Current password", "新密碼（至少 6 碼）": "New password (at least 6 characters)", "確認新密碼": "Confirm new password", "更新密碼": "Update password", "密碼已更新": "Password updated", "目前密碼不正確": "Incorrect current password", "介面與顯示偏好": "Appearance", "深色／淺色": "Appearance mode", "跟隨系統": "System default", "淺色模式": "Light", "深色模式": "Dark", "字型大小": "Font size", "標準": "Default", "大": "Large", "特大": "Extra large", "護眼／夜燈": "Night light", "夜燈調整此頁的顯示色溫。": "Night light adjusts the color temperature of this page.", "暖色": "Warm", "更暖": "Warmer", "介面配色": "Accent color", "經典科技藍": "Classic Blue", "沉穩森林綠": "Emerald Green", "活力暖橘色": "Warm Orange", "優雅靛紫": "Royal Indigo", "極簡石墨黑": "Monochrome Slate", "柔和玫瑰粉（選配）": "Rose (optional)", "通知偏好": "Notification preferences", "訂餐與餐點異動": "Orders and changes", "帳號動態": "Account activity", "許願進度": "Suggestion updates", "裝置與系統權限": "Device permissions", "GPS 定位": "GPS location", "測試定位": "Test location", "相簿存取": "Photo access", "選取測試照片": "Choose a test photo", "權限由瀏覽器管理。選取的測試照片不會儲存。": "Permissions are managed by your browser. The test photo is not saved.", "已允許": "Allowed", "未允許": "Denied", "尚未詢問": "Not requested yet", "由瀏覽器管理": "Managed by the browser", "查詢中": "Checking", "關於與法務資訊": "About and legal", "檢查更新": "Check for updates", "服務條款": "Terms of service", "隱私權政策": "Privacy policy", "刪除帳號": "Delete account", "確認刪除帳號": "Confirm account deletion", "登出或刪除帳號": "Sign out or delete account", "這是單檔 HTML 版本。請以新版檔案替換目前檔案進行更新。": "This is a standalone HTML file. Replace it with a newer file to update.", "點餐簿為班級訂餐示範工具。助教需自行核對品項、金額與配送資料，再向店家確認。付費、付款與取消均依店家實際約定。": "Mealbook is a class ordering demo. Verify items, totals, and delivery details with the store. The store sets its own payment and cancellation terms.", "帳號、訂單、評論、通知與上傳照片保存在目前瀏覽器。定位僅在使用定位功能時請求，地圖及 Places 查詢由 Google 提供。瀏覽器的清除網站資料功能可移除本機資料。": "Accounts, orders, reviews, notifications, and photos are stored in this browser. Location is requested when you use location tools. Google provides maps and Places search. Clear your site data to erase local data.", "刪除本機會員帳號、聯絡資料及頭像。班級訂單和評論仍會保留。": "Deletes the local account, contact details, and avatar. Class orders and reviews are retained.", "示範控制": "Demo controls", "更多示範設定": "More demo settings", "使用模擬時間": "Use demo time", "模擬時間": "Demo time", "重設示範資料": "Reset demo data", "切換身分": "Switch demo identity", "身分": "Identity", "現在": "Now", "顯示版型": "Layout", "手機版": "Mobile layout", "PC 版": "PC layout", "跳至主要內容": "Skip to main content", "功能分頁": "Main navigation", "已開單": "Orders open", "未開單": "Orders not open", "已結單": "Orders closed", "已取消": "Cancelled", "待重選": "Choose again", "待確認新價": "Confirm new price", "有效": "Active", "總計": "Total", "份數": "Portions", "客製／備註明細": "Options and notes", "本班發放明細": "Class distribution list", "店家檔案含地址、電話、Google Maps、LINE 訂餐連結、客製設定與合作習性備註。": "Store records include address, phone, Google Maps, LINE, meal options, and delivery notes.", "負評百分比 = 本班「不喜歡」評論數 ÷ 本班有效評論總數。尚無評論時顯示「尚無評價」。": "The negative percentage is the share of reviews from this class marked Dislike.", "餐點圖片：有「實拍照」的是助教上傳的照片，其餘為依品名產生的示意圖。": "Photos are supplied by teaching assistants. Other meal images are illustrations.", "每筆已完成的訂單只有一筆評論，可隨時回來修改。評論會更新店家的班級負評百分比與便當實拍照。": "Each completed order can have one review. You can edit it later. Reviews update the class rating and gallery.", "餐點發放完成後，就可以在這裡評分並上傳便當照片。": "Once your meal is distributed, rate it, write a review, or share a photo.", "想吃附近的店？提供店家資訊給助教審核，進度會同步顯示在你與助教的小鈴鐺。": "Suggest a store for your teaching assistant to review. Both of you receive updates in Notifications.", "定位後列出附近可訂餐的店家，點「匯入」會帶入店家資料與菜單草稿，核對後儲存就能用來開單。": "Find restaurants nearby. Import a store, verify its details and menu, and save it to use for orders.", "未設定 Google Maps API 金鑰，清單為模擬的附近店家與菜單（實際位置以地圖為準）；地圖本身是真實的 Google 地圖，可直接查看附近餐廳。": "The list shows demo stores when Places data is unavailable. Use the Google map for real-world locations.", "Google 地圖不提供菜單，匯入後可上傳菜單圖片用 AI 辨識。": "Google's results do not include menus. Add the menu after importing the store.", "進階：使用真實 Google 地點資料": "Advanced: use live Google Places results", "儲存並重新搜尋": "Save and search again", "清除金鑰": "Clear key", "瀏覽器詢問位置權限時請按「允許」；若拒絕會改用預設位置（學校）。": "Allow location access if prompted. If denied, the app uses the school's location.", "先到「開單設定」選店並發布開單，助教就能和同學一起訂餐。": "Choose a store and publish an order from Home so your class can start ordering.", "助教選定店家並發布開單後，小鈴鐺會通知你。": "You will receive a notification when your teaching assistant opens ordering.", "請重選可訂餐點或取消訂單。": "Choose another available item or cancel the order.", "請確認新價、換餐或取消。": "Confirm the new price, change the meal, or cancel.", "請選擇喜歡或不喜歡": "Choose Like or Dislike.", "餐點示意": "Meal illustration", "今日沒有收到其他班的併單申請。": "No incoming requests today.", "助教也可以一起訂餐": "Teaching assistants can place orders", "助教的訂單會和同學一起統計、匯出，名單上座號顯示「助教」；也可以替請假的同學代訂。": "Your order is included with class orders. You can also order for a classmate.", "例外：結單時仍未處理的售完／調價訂單": "Unresolved orders at checkout", "店家仍可供應，保留": "Keep order; stock available", "以新價保留": "Keep at new price", "取消此單": "Cancel this order", "各班分袋（匯出時以「下面另一袋」區隔）": "Separate orders into bags by class", "格式化訂單（可再微調後複製）": "Formatted order (edit before copying)", "已向店家送出訂單？": "Have you placed the order?", "已用 LINE 下單": "Ordered via LINE", "已用電話下單": "Ordered by phone", "店家已接單": "Store confirmed", "聯繫店家 LINE": "Contact on LINE", "致電店家": "Call store", "再次複製訂單": "Copy order again", "取餐前查看配送備註": "Review delivery notes", "輸入訊息，按 Enter 送出": "Type a message and press Enter", "還沒有訊息，打個招呼吧！": "No messages yet. Say hello!", "帳號已刪除": "Account deleted", "搜尋店家": "Search restaurants", "輸入店名或地址": "Search by name or address", "找不到符合的店家。": "No matching restaurants.", "選取 HTML 檔案比對版本": "Compare with another HTML file", "目前版本": "Current version", "無法辨識所選檔案的點餐簿版本": "Mealbook version could not be read from this file", "已成功開啟相簿選擇器": "Photo picker opened", "已取得定位": "Location detected"};
 function translate(text) {
   const key = text.trim();
   if (!key) return text;
@@ -3557,9 +3830,15 @@ function localize(root) {
   }
 }
 
-const APP_VERSION = '3.4.1';
-const DISPLAY_DEFAULTS = {language:'zh', clock:'24', mode:'system', accent:'blue', warmth:'off', font:'normal'};
+const APP_VERSION = '3.5.0';
+Object.assign(EN, {'語言':'Language','新增':'Add','輸入新公告內容':'Write an announcement','返回':'Back','儲存評論':'Save review','送出評論':'Submit review','更新評論':'Update review','編輯':'Edit','確認資訊':'Confirm details','客製／備註':'Options and notes','已結單・鎖定':'Orders closed','訂購須知':'Ordering notes','正在抽籤…':'Picking a store…','在地圖查看':'View on map','許願新店':'Suggest a store'});
+const DISPLAY_DEFAULTS = {language:'zh', clock:'24', mode:'light', accent:'blue', warmth:'off', font:'normal'};
 const ACCENTS = {blue:'柔和科技藍', green:'鼠尾草綠', orange:'柔霧暖橘', purple:'灰調紫', slate:'柔和石墨灰', rose:'灰調玫瑰粉（選配）'};
+Object.assign(EN, {'過往評論':'Past reviews','＋新增評論':'+ Add review','新增評論':'Add review','編輯評論':'Edit review',
+  '依店家搜尋評論':'Search reviews by restaurant','搜尋現有餐廳':'Search restaurants','展開或收合其他公告':'Toggle older announcements',
+  '展開或收合其餘店家排名':'Toggle remaining rankings','找不到符合的店家。':'No matching restaurants.',
+  '找不到符合的評論。':'No matching reviews.','請選擇店家':'Select a restaurant','上傳照片':'Upload photo',
+  '更換照片':'Replace photo','拍攝照片':'Take photo','調價':'Update price'});
 const notificationLabels = {order:'訂餐與餐點異動', reminder:'結單前提醒', announcement:'班級公告', merge:'跨班團購', wish:'許願進度', review:'餐後評論', account:'帳號動態'};
 const display = () => ({...DISPLAY_DEFAULTS, accent:S.themes[userKey()] || DISPLAY_DEFAULTS.accent, ...S.display});
 const viewingTheme = window.matchMedia('(prefers-color-scheme: dark)');
@@ -3739,10 +4018,8 @@ function viewSettings() {
     <details class="settings-section" data-settings-section="notifications"><summary>通知偏好</summary><div class="settings-content"><div class="pref-list">
       ${Object.entries(notificationLabels).map(([key,label]) => `<label class="check pref-row"><input type="checkbox" data-change="notificationPref" data-field="${key}" ${S.settings?.[userKey()]?.notifications?.[key] === false ? '' : 'checked'}> ${label}</label>`).join('')}</div></div></details>
     <details class="settings-section" data-settings-section="security"><summary>密碼與安全</summary><div class="settings-content"><button class="btn ghost" data-act="password">修改密碼</button></div></details>
-    <details class="settings-section" data-settings-section="language"><summary>語言與時間格式</summary><div class="settings-content"><div class="form-grid">
-      ${select('language','介面語言',{zh:'繁體中文',en:'English'})}
-      ${select('clock','時間格式',{'24':'24 小時制','12':'12 小時制'})}</div>
-      <p class="hint">現在 <time>${hm(now())}</time></p></div></details>
+    <details class="settings-section" data-settings-section="language"><summary>語言</summary><div class="settings-content"><div class="form-grid">
+      ${select('language','介面語言',{zh:'繁體中文',en:'English'})}</div></div></details>
     <details class="settings-section" data-settings-section="permissions"><summary>裝置與系統權限</summary><div class="settings-content">
       <div class="row between pref-row"><b>GPS 定位</b><span class="muted" id="gpsStatus">${permissionLabel[UI.gpsStatus] || '查詢中'}</span><button class="btn sm ghost" data-act="permissionGps">測試定位</button></div>
       <div class="row between pref-row"><b>相簿存取</b><label class="btn sm ghost">選取測試照片<input type="file" accept="image/*" data-change="permissionPhoto" hidden></label></div>
@@ -3763,7 +4040,29 @@ function viewSettings() {
 }
 const VIEWS = { nearby: viewNearby, settings: viewSettings, setup: viewSetup, manage: viewManage, stats: viewStats, merge: viewMerge, stores: viewStores, wishes: viewWishes, order: viewOrder, review: viewReview, browse: viewBrowse, wish: viewWish };
 
+function applyNameSearch(input) {
+  const scope = input.closest('[data-name-search-scope]');
+  let count = 0;
+  scope.querySelectorAll('[data-name-result]').forEach(card => {
+    card.hidden = !nameMatches(card.dataset.nameResult, input.value);
+    if (!card.hidden) count++;
+  });
+  const unfiltered = $('[data-unfiltered]', scope);
+  if (unfiltered) unfiltered.hidden = Boolean(input.value.trim());
+  $('[data-no-name-results]', scope).hidden = count > 0;
+}
+
 const ACT = {
+  toggleSection: (_, button) => {
+    const id = button.getAttribute('aria-controls'), target = document.getElementById(id);
+    target.hidden = !target.hidden;
+    (UI.expanded ||= {})[id] = !target.hidden;
+    button.setAttribute('aria-expanded', String(!target.hidden));
+    if (target.matches('input')) {
+      if (target.hidden) { target.value = ''; INP.nameSearch(target); }
+      else target.focus();
+    }
+  },
   member: (_, el) => openMember('overview', el),
   classHistory: (_, el) => openClassHistory(el),
   memberHistory: (_, el) => openMember('history', el),
@@ -3802,6 +4101,12 @@ const ACT = {
   layout: d => changeLayout(d.mode),
   storeSort: d => { if (Object.hasOwn(STORE_SORTS, d.sort)) { UI.storeSort = d.sort; render(); } },
   mapSort: d => { UI.mapQuery = $('#nbQuery')?.value || ''; UI.mapSort = d.sort; render(); },
+  mapClear: () => { UI.mapQuery = ''; render(); $('#nbQuery')?.focus(); },
+  storePane: (d, el) => {
+    const card = el.closest('.menu-store');
+    card.querySelectorAll('[data-pane]').forEach(button => button.setAttribute('aria-pressed', button === el));
+    card.querySelectorAll('[data-store-pane]').forEach(pane => { pane.hidden = pane.dataset.storePane !== d.pane; });
+  },
   mapSearch: () => { UI.mapQuery = $('#nbQuery')?.value || ''; render(); $('#nbQuery')?.focus(); },
   storeReviews: (d, el) => openStoreReviews(d.id, el, d.scope),
   railNext: (_, el) => {
@@ -3819,6 +4124,7 @@ const ACT = {
     if (!hasActiveLogin() || !Object.hasOwn(VIEWS, d.id)) return;
     if (S.user.role === 'stu' && !['order','review','browse','wish','settings'].includes(d.id)) return;
     if (d.id !== 'nearby') UI.nb = null;
+    if (d.id !== 'setup') UI.drawTicket = null;
     UI.tab[S.user.role] = d.id; UI.dupId = null; render(); window.scrollTo(0, 0);
     if (d.id === 'order' && !hasActiveLogin()) openOrderLogin();
   },
@@ -3876,6 +4182,7 @@ const ACT = {
   closeModal: () => {
     UI.afterOrderLogin = false;
     UI.switchAccount = false;
+    UI.newReview = null;
     const review = UI.lb?.backToReviews;
     UI.lb = null;
     if (review) return openStoreReviews(review.id, null, review.scope);
@@ -3893,14 +4200,44 @@ const ACT = {
   },
   // 開單
   drawStore: () => {
-    const d = draft(S.user.cls);
+    if (UI.drawTicket) return;
     if (!S.stores.length) return toast('目前沒有店家，請先新增', 'err');
-    const pool = S.stores.length > 1 ? S.stores.filter(s => s.id !== d.candidate) : S.stores;
-    d.mode = 'draw'; d.candidate = pool[Math.floor(Math.random() * pool.length)].id; render();
+    const cls = S.user.cls, d = draft(cls);
+    const pool = S.stores.length > 1 ? S.stores.filter(st => st.id !== d.candidate) : S.stores;
+    const result = pool[Math.floor(Math.random() * pool.length)];
+    const slots = byRank(S.stores, cls);
+    const ticket = { storeId: result.id, name: slots[Math.floor(Math.random()*slots.length)].name };
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    UI.setupClass = cls;
+    UI.drawTicket = ticket;
+    render();
+    const tile = $('.draw-name span');
+    const shuffle = reducedMotion ? null : setInterval(() => {
+      if (UI.drawTicket !== ticket) { clearInterval(shuffle); return; }
+      const options = slots.filter(s => s.name !== ticket.name); if (options.length) ticket.name = options[Math.floor(Math.random()*options.length)].name;
+      if (tile) { tile.textContent = ticket.name; tile.animate?.([{transform:"translateY(75%)",opacity:.4},{transform:"translateY(0)",opacity:1}],95); }
+    }, 120);
+    setTimeout(() => {
+      clearInterval(shuffle);
+      if (UI.drawTicket !== ticket) return;
+      ticket.name = result.name; if (tile) tile.textContent = result.name;
+
+      setTimeout(() => {
+        if (UI.drawTicket !== ticket) return;
+        UI.drawTicket = null;
+        if (!hasActiveLogin() || S.user.role !== 'ta' || S.user.cls !== cls || UI.tab.ta !== 'setup') return;
+        d.mode = 'draw';
+        d.storeId = null;
+        d.items = [];
+        d.candidate = ticket.storeId;
+        render();
+        $('.draw-actions button')?.focus({preventScroll:true});
+      }, 1000);
+    }, reducedMotion ? 0 : 1050);
   },
-  manualStores: () => { const d = draft(S.user.cls); d.mode = 'manual'; d.candidate = null; render(); },
+  manualStores: () => { UI.drawTicket = null; UI.setupClass = S.user.cls; const d = draft(S.user.cls); d.mode = 'manual'; d.candidate = null; render(); },
   setMode: d => { draft(S.user.cls).mode = d.m; render(); },
-  pickStore: d => { const dr = draft(S.user.cls), st = storeById(d.id); dr.mode = 'manual'; dr.candidate = null; dr.storeId = st.id; dr.items = st.menu.map(m => m.id); render(); },
+  pickStore: d => { UI.drawTicket = null; UI.setupClass = S.user.cls; const dr = draft(S.user.cls), st = storeById(d.id); if (dr.mode !== 'draw' || dr.candidate !== st.id) { dr.mode = 'manual'; dr.candidate = null; } dr.storeId = st.id; dr.items = st.menu.map(m => m.id); render(); },
   reselectStore: () => { const d = draft(S.user.cls); d.storeId = null; d.candidate = null; d.mode = null; render(); },
   itemsAll: () => { const d = draft(S.user.cls); d.items = storeById(d.storeId).menu.map(m => m.id); render(); },
   itemsNone: () => { draft(S.user.cls).items = []; render(); },
@@ -3955,7 +4292,7 @@ const ACT = {
   },
   selectDelivery: d => {
     const s = curSession(S.user.cls);
-    if (S.user.role !== 'ta' || s?.status !== 'accepted') return;
+    if (S.user.role !== 'ta' || s?.hostCls !== S.user.cls || !['locked','ordered','accepted'].includes(s.status)) return;
     const orders = sessOrders(s.id).filter(o => o.status === 'ok' && o.cls === d.cls);
     const checked = !orders.every(o => o.delivered);
     const timestamp = Date.now();
@@ -3964,18 +4301,18 @@ const ACT = {
   },
   deliverAll: () => {
     const s = curSession(S.user.cls);
-    if (S.user.role !== 'ta' || s?.status !== 'accepted') return;
+    if (S.user.role !== 'ta' || s?.hostCls !== S.user.cls || !['locked','ordered','accepted'].includes(s.status)) return;
     const timestamp = Date.now();
     sessOrders(s.id).filter(o => o.status === 'ok').forEach(o => markDelivered(o, true, timestamp, s));
     s.deliveredAt = timestamp;
     s.status = 'done';
     const keys = sessOrders(s.id).filter(o => o.status === 'ok').map(o => seatKey(o.cls, o.seat));
-    notify(keys, `今日「${storeById(s.storeId).name}」已發放完成，用餐後歡迎到「餐後評論」按喜歡／不喜歡並上傳便當照。`, { page:'review', session:s.id });
+    notify(keys, `今日「${storeById(s.storeId).name}」已發放完成，用餐後歡迎到「評論」頁評分並上傳便當照。`, { page:'review', session:s.id });
     render(); toast('發放完成，已通知同學評論', 'ok');
   },
   // 店家
   newStore: d => openStoreEditor(null, d.ret), editStore: d => openStoreEditor(d.id, d.ret),
-  nearby: d => openNearby(d.ret),
+  nearby: d => { UI.drawTicket = null; openNearby(d.ret); },
   nbBack: () => { const ret = UI.nb?.ret; UI.nb = null; UI.tab.ta = ret || 'stores'; render(); window.scrollTo(0, 0); },
   nbLocate: () => locateMe(),
   nbFocus: d => { UI.nb.focus = d.id; render(); if (isMobile()) $('.nb-map')?.scrollIntoView({ behavior: 'smooth' }); },
@@ -4013,14 +4350,42 @@ const ACT = {
   editOrder: d => {
     if (!hasActiveLogin()) return openOrderLogin();
     const o = S.orders.find(x => x.id === d.id); if (!o || !canEditOrder(o)) return;
-    if (orderSession()?.id !== o.sessionId) return;
+    if (orderSession()?.id !== o.sessionId || !canWrite(orderSession()) || o.status === 'cancelled') return;
     initForm(orderSession(), o.seat, o); UI.of.sessionId = o.sessionId; UI.dupId = null; render();
-    $('#orderForm')?.scrollIntoView({ behavior: 'smooth' });
+    $('#orderForm')?.focus({preventScroll:true});
+    $('#orderForm')?.scrollIntoView({ behavior: 'smooth', block:'start' });
   },
   cancelEdit: () => { UI.of = null; UI.dupId = null; render(); },
   cancelOrder: d => cancelOrder(d.id), confirmPrice: d => confirmPrice(d.id),
   // 評論
-  rvLike: d => { UI.rv[d.id].like = d.v === '1'; render(); },
+  newReview: (_, trigger) => {
+    UI.newReview = {storeId:'', rating:0, text:'', photo:''};
+    reviewComposer(trigger);
+  },
+  editPastReview: (data, trigger) => {
+    const r = S.reviews.find(review => review.id === data.id && review.cls === S.user.cls && review.seat === mySeat());
+    if (!r?.orderId || !storeById(r.storeId)) return;
+    UI.newReview = { orderId:r.orderId, storeId:r.storeId, rating:ratingValue(r), text:r.text || '', photo:r.photo || '' };
+    reviewComposer(trigger, '.star-picker button');
+  },
+  reviewStar: d => {
+    UI.newReview.rating = Number(d.v);
+    reviewComposer(null, `.star-picker [data-v="${d.v}"]`);
+  },
+  reviewRemovePhoto: () => {
+    UI.newReview.photo = '';
+    reviewComposer(null, '.review-file');
+  },
+  reviewSave: submitStoreReview,
+  rvRate: d => { UI.rv[d.id].rating = Number(d.v); render(); $(`#review-${d.id} [data-v="${d.v}"]`)?.focus(); },
+  rvEdit: d => {
+    const r = S.reviews.find(review => review.orderId === d.id);
+    if (!r) return;
+    UI.rv[d.id] = {rating:ratingValue(r), text:r.text || '', photo:r.photo || ''};
+    render();
+    $(`#review-${d.id} .star-picker button[aria-pressed="true"]`)?.focus();
+  },
+  rvCancel: d => { delete UI.rv[d.id]; render(); },
   rvPhotoDel: d => { UI.rv[d.id].photo = ''; render(); },
   rvSave: d => saveReview(d.id),
   // 許願
@@ -4030,6 +4395,28 @@ const ACT = {
 };
 
 const CHG = {
+  reviewStore: input => {
+    Object.assign(UI.newReview, {storeId:input.value, rating:0, text:'', photo:'', uploading:null});
+    reviewComposer();
+  },
+  reviewPhoto: async input => {
+    const draft = UI.newReview, file = input.files[0];
+    if (!draft || !file) return;
+    const token = {};
+    draft.uploading = token;
+    const current = () => UI.newReview === draft && draft.uploading === token;
+    try {
+      const photo = await readImage(file, 640);
+      if (!current()) return;
+      draft.photo = photo;
+      draft.uploading = null;
+      reviewComposer(null, '.review-file');
+    } catch (e) {
+      if (!current()) return;
+      draft.uploading = null;
+      toast('無法讀取這張圖片', 'err');
+    }
+  },
   display: el => {
     const field = el.dataset.field;
     S.display = {...display(), [field]:el.value}; render();
@@ -4092,7 +4479,7 @@ const CHG = {
   expSplit: el => { const s = curSession(S.user.cls); s.exp.split = el.checked; s.exp.text = ''; render(); },
   deliver: el => {
     const s = curSession(S.user.cls);
-    if (S.user.role !== 'ta' || s?.status !== 'accepted') return;
+    if (S.user.role !== 'ta' || s?.hostCls !== S.user.cls || !['locked','ordered','accepted'].includes(s.status)) return;
     const order = sessOrders(s.id).find(o => o.id === el.value && o.status === 'ok');
     if (!order) return;
     markDelivered(order, el.checked, Date.now(), s); render();
@@ -4135,6 +4522,11 @@ const CHG = {
 };
 
 const INP = {
+  reviewText: input => { UI.newReview.text = input.value; },
+  nameSearch: input => {
+    (UI.search ||= {})[input.id] = input.value;
+    applyNameSearch(input);
+  },
   filterOrders: input => {
     const group = input.closest('.compact-orders');
     const terms = input.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
